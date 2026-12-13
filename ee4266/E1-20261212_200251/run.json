@@ -1,0 +1,46 @@
+{
+  "run_id": "E1-20261212_200251",
+  "experiment": "E1",
+  "samples_target": 200,
+  "interval_s": 1.0,
+  "mode": "A-CON",
+  "netem": {
+    "wlan0": "none",
+    "eth0": "none"
+  },
+  "mqtt_esp32": {
+    "clean_session": 0,
+    "client_id": "esp32-1",
+    "keep_alive_s": 30,
+    "outbox_limit_s": 300,
+    "message_retransmit_timeout_s": 10,
+    "auto_reconnect": true
+  },
+  "coap_esp32": {
+    "ack_timeout_s": 2,
+    "max_retransmit": 4,
+    "nstart": 1
+  },
+  "bridge_mqtt": {
+    "clean_session": 0,
+    "client_id": "bridge-g03",
+    "publish_qos": 1,
+    "subscribe_cmd_qos": 1,
+    "reconnect_backoff_s": "1-8",
+    "queue_max_size": 500,
+    "overflow_policy": "drop_oldest"
+  },
+  "logger": {
+    "subscribe_qos": 2,
+    "granted_qos": 2,
+    "clean_session": 0,
+    "client_id": "logger-g03"
+  },
+  "clock_offset_est_ms": {
+    "before": 1.193,
+    "after": 1.1045
+  },
+  "t_start_ms": 1797080573128,
+  "t_end_ms": 1797080778544,
+  "shuffle_seed": null
+}
