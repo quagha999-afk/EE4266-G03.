@@ -290,6 +290,31 @@ async def measure_esp_clock(esp_ip: str, count: int = 10) -> Dict[str, Any]:
     return compute_clock_metrics(samples)
 
 
+async def sync_esp_sntp(esp_ip: str, timeout_s: float = 5.0) -> bool:
+    """Yeu cau ESP32 dong bo lai SNTP giua cac luot chay (truoc Buoc 1 & Buoc 2)."""
+    resp = await coap_json(
+        "POST",
+        f"coap://{esp_ip}:5683/control",
+        {"action": "sntp_sync"},
+        timeout_s=3.0,
+    )
+    if not resp or not resp.get("ok"):
+        print(f"[SNTP SYNC WARN] Khong goi duoc action=sntp_sync tai {esp_ip}: {resp}", flush=True)
+        return False
+
+    before = int(resp.get("sntp_sync_count", 0))
+    deadline = time.time() + timeout_s
+    while time.time() < deadline:
+        await asyncio.sleep(0.25)
+        st = await coap_json("GET", f"coap://{esp_ip}:5683/stats", timeout_s=2.0)
+        if st is not None and int(st.get("sntp_sync_count", 0)) > before:
+            print(f"[SNTP SYNC] ESP32 dong bo lai thanh cong (count={st.get('sntp_sync_count')})", flush=True)
+            return True
+
+    print(f"[SNTP SYNC WARN] Het {timeout_s}s nhung sntp_sync_count chua tang (before={before})", flush=True)
+    return False
+
+
 def discover_esp_ip(if_wifi: str, fallback: str = "10.42.0.99") -> str:
     # 1. Thu lay tu bridge_status localhost
     status = asyncio.run(coap_json("GET", "coap://127.0.0.1:5683/bridge_status", timeout_s=2.0))
@@ -318,9 +343,17 @@ def execute_single_run(args: argparse.Namespace, mode: str, seed_used: Optional[
     base_dir = os.path.expanduser(args.base_dir)
     run_dir = os.path.join(base_dir, run_id)
     os.makedirs(run_dir, exist_ok=True)
+    try:
+        os.chmod(run_dir, 0o777)
+    except OSError:
+        pass
 
     esp_ip = args.esp_ip or discover_esp_ip(args.if_wifi)
     print(f"\n========== RUN {run_id} (mode={mode}, esp={esp_ip}) ==========", flush=True)
+
+    # Buoc 0: Tu dong bo lai SNTP tren ESP32 truoc moi luot de chong troi dong ho
+    if not args.no_sync_before_run:
+        asyncio.run(sync_esp_sntp(esp_ip, timeout_s=5.0))
 
     # Buoc 1: Kiem tra dieu kien bat dau (hang doi rong, trang thai bridge/ESP32)
     bridge_status_before = asyncio.run(coap_json("GET", "coap://127.0.0.1:5683/bridge_status", timeout_s=3.0))
@@ -349,6 +382,24 @@ def execute_single_run(args: argparse.Namespace, mode: str, seed_used: Optional[
     clock_before = asyncio.run(measure_esp_clock(esp_ip, count=10))
     chrony_before = get_chrony_info()
     print(f"[CLOCK BEFORE] { {k: v for k, v in clock_before.items() if k != 'raw'} }", flush=True)
+
+    # Buoc 2b: Pre-connect MQTT cho Luong B truoc khi dat netem va bat tcpdump
+    if mode.startswith("B-") and esp_stats_before is not None:
+        is_conn = bool(esp_stats_before.get("mqtt_connected", False))
+        if not is_conn:
+            asyncio.run(coap_json("POST", f"coap://{esp_ip}:5683/control", {
+                "action": "mqtt_start",
+                "keep_alive_s": args.keep_alive,
+                "retransmit_timeout_ms": args.retransmit_ms,
+            }, timeout_s=4.0))
+            pre_deadline = time.time() + 5.0
+            while time.time() < pre_deadline:
+                time.sleep(0.25)
+                st_pre = asyncio.run(coap_json("GET", f"coap://{esp_ip}:5683/stats", timeout_s=2.0))
+                if st_pre is not None and st_pre.get("mqtt_connected", False):
+                    is_conn = True
+                    break
+        print(f"[MQTT PRE-CONNECT] connected={is_conn}", flush=True)
 
     # Buoc 3: Tat offload & luu bang chung + ap dung netem 2 chieu + bat tcpdump
     offload_wifi = disable_and_check_offload(args.if_wifi)
@@ -455,6 +506,12 @@ def execute_single_run(args: argparse.Namespace, mode: str, seed_used: Optional[
                 if st_esp is not None:
                     if st_esp.get("phase") != "idle" or st_esp.get("q_len", 0) > 0:
                         esp_done = False
+                    elif mode in ("B-Q1", "B-Q2"):
+                        inflight = st_esp.get("mqtt_inflight", 0)
+                        acked_or_failed = st_esp.get("send_ok", 0) + st_esp.get("send_fail", 0)
+                        enqueued = st_esp.get("enqueued", 0)
+                        if inflight > 0 or acked_or_failed < enqueued:
+                            esp_done = False
                 br_done = True
                 if mode.startswith("A-"):
                     st_br = asyncio.run(coap_json("GET", "coap://127.0.0.1:5683/bridge_status", timeout_s=2.0))
@@ -631,6 +688,7 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser.add_argument("--netem-up", default=None, help="Ghi de netem cho eth0")
     parser.add_argument("--base-dir", default=os.path.expanduser("~/ee4266/experiments"), help="Thu muc luu cac luot chay")
     parser.add_argument("--allow-no-esp", action="store_true", help="Khong dung neu ESP32 chua tra loi /stats")
+    parser.add_argument("--no-sync-before-run", action="store_true", help="Tat tu dong dong bo SNTP truoc moi luot")
     return parser.parse_args(argv)
 
 

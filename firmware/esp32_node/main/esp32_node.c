@@ -61,7 +61,7 @@
 #define LED_GPIO_PIN            2
 #define SAMPLE_QUEUE_LEN        64
 #define CMD_HISTORY_LEN         32
-#define MQTT_INFLIGHT_LEN       128
+#define MQTT_INFLIGHT_LEN       210
 #define MQTT_EARLY_DONE_LEN     16
 #define RUN_ID_MAX_LEN          48
 
@@ -325,6 +325,8 @@ static void wifi_init_sta(void) {
     ESP_ERROR_CHECK(esp_wifi_start());
     /* Tat che do ngu Wi-Fi (modem sleep) de giam RTT/SNTP offset < 10 ms (Muc 6.7) */
     ESP_ERROR_CHECK(esp_wifi_set_ps(WIFI_PS_NONE));
+    /* Giam cong suat phat Wi-Fi xuong 11 dBm (44 * 0.25 dBm) de tranh sut ap USB/brownout */
+    ESP_ERROR_CHECK(esp_wifi_set_max_tx_power(44));
 
     xEventGroupWaitBits(s_wifi_event_group, WIFI_CONNECTED_BIT, pdFALSE, pdTRUE, portMAX_DELAY);
 }
@@ -667,6 +669,7 @@ static void hnd_get_stats(coap_resource_t *resource, coap_session_t *session,
     uint32_t gen, enq, drop, ok, fail;
     unsigned long max_q, cur_q;
     int ka, rto, led;
+    int inflight = 0;
     int64_t last_ver;
 
     xSemaphoreTake(s_state_mux, portMAX_DELAY);
@@ -686,9 +689,17 @@ static void hnd_get_stats(coap_resource_t *resource, coap_session_t *session,
     last_ver = s_last_ver;
     xSemaphoreGive(s_state_mux);
 
+    xSemaphoreTake(s_inflight_mux, portMAX_DELAY);
+    for (int i = 0; i < MQTT_INFLIGHT_LEN; i++) {
+        if (s_mqtt_inflight[i].used) {
+            inflight++;
+        }
+    }
+    xSemaphoreGive(s_inflight_mux);
+
     cur_q = (unsigned long)uxQueueMessagesWaiting(s_sample_queue);
 
-    char buf[512];
+    char buf[600];
     int len = snprintf(
         buf, sizeof(buf),
         "{\"run\":\"%s\",\"dev\":\"%s\",\"boot\":%" PRId32
@@ -696,14 +707,14 @@ static void hnd_get_stats(coap_resource_t *resource, coap_session_t *session,
         ",\"generated\":%" PRIu32 ",\"enqueued\":%" PRIu32
         ",\"dropped_src\":%" PRIu32 ",\"send_ok\":%" PRIu32
         ",\"send_fail\":%" PRIu32 ",\"max_q_len\":%lu,\"q_len\":%lu"
-        ",\"mqtt_connected\":%s,\"sntp_sync_count\":%" PRIu32
+        ",\"mqtt_connected\":%s,\"mqtt_inflight\":%d,\"sntp_sync_count\":%" PRIu32
         ",\"last_sntp_ms\":%" PRId64 ",\"led_state\":%d,\"last_ver\":%" PRId64
         ",\"keep_alive_s\":%d,\"outbox_expiry_ms\":%d,\"retransmit_timeout_ms\":%d"
         ",\"coap_ack_timeout_s\":%d,\"coap_max_retransmit\":%d,\"coap_nstart\":%d}",
         run_copy, DEV_ID, s_boot_count,
         mode_to_str(mode_copy), phase_to_str(phase_copy),
         gen, enq, drop, ok, fail, max_q, cur_q,
-        s_mqtt_connected ? "true" : "false",
+        s_mqtt_connected ? "true" : "false", inflight,
         s_sntp_sync_count, s_last_sntp_ms,
         led, last_ver, ka, CONFIG_MQTT_OUTBOX_EXPIRED_TIMEOUT_MS, rto,
         COAP_ACK_TIMEOUT_SEC, COAP_MAX_RETRANSMIT_VAL, COAP_NSTART_VAL);
@@ -840,6 +851,14 @@ static void hnd_post_control(coap_resource_t *resource, coap_session_t *session,
         s_mqtt_cmd_pending = true;
         xSemaphoreGive(s_state_mux);
         snprintf(resp_buf, sizeof(resp_buf), "{\"ok\":true,\"mqtt\":\"stopping\"}");
+    } else if (strcmp(action, "sntp_sync") == 0) {
+        uint32_t before = s_sntp_sync_count;
+        bool restarted = esp_sntp_restart();
+        ESP_LOGI(TAG, "CTRL_SNTP_SYNC restarted=%d count_before=%" PRIu32 " t_ms=%" PRId64,
+                 (int)restarted, before, get_time_ms());
+        snprintf(resp_buf, sizeof(resp_buf),
+                 "{\"ok\":true,\"restarted\":%s,\"sntp_sync_count\":%" PRIu32 "}",
+                 restarted ? "true" : "false", before);
     } else {
         ok = false;
         snprintf(resp_buf, sizeof(resp_buf), "{\"ok\":false,\"err\":\"unknown_action\"}");

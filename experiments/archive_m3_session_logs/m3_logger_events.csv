@@ -1,0 +1,10 @@
+t_ms,event,detail
+1798190889071,CONNECT,rc=Success session_present=True
+1798190889075,SUBACK,mid=1 granted_qos=[2] ok=True
+1798198583945,DISCONNECT,rc=Keep alive timeout
+1798198868279,DISCONNECT,rc=Keep alive timeout
+1798198869530,CONNECT,rc=Success session_present=True
+1798198869597,SUBACK,mid=2 granted_qos=[2] ok=True
+1798203071731,DISCONNECT,rc=Unspecified error
+1798203074783,CONNECT,rc=Success session_present=True
+1798203074788,SUBACK,mid=3 granted_qos=[2] ok=True

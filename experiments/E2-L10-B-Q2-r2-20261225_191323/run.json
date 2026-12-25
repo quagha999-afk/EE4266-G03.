@@ -1,0 +1,91 @@
+{
+  "run_id": "E2-L10-B-Q2-r2-20261225_191323",
+  "experiment": "E2-L10",
+  "mode": "B-Q2",
+  "rep": 2,
+  "samples_target": 200,
+  "interval_s": 1.0,
+  "warmup_s": 10,
+  "drain_max_s": 120,
+  "tail_s": 30,
+  "uplink": "ethernet",
+  "interfaces": {
+    "wifi": "wlan0",
+    "up": "eth0"
+  },
+  "esp_ip": "10.42.0.99",
+  "netem": {
+    "wlan0": {
+      "egress": "loss 10%",
+      "ingress": "loss 10%"
+    },
+    "eth0": {
+      "egress": "none",
+      "ingress": "none"
+    }
+  },
+  "mqtt_esp32": {
+    "clean_session": 0,
+    "client_id": "g03-esp32-1",
+    "keep_alive_s": 30,
+    "outbox_expiry_ms": 360000,
+    "message_retransmit_timeout_ms": 10000,
+    "auto_reconnect": true
+  },
+  "coap_esp32": {
+    "ack_timeout_s": 2,
+    "max_retransmit": 4,
+    "nstart": 1
+  },
+  "bridge_mqtt": {
+    "clean_session": 0,
+    "client_id": "bridge-g03",
+    "publish_qos": 1,
+    "subscribe_cmd_qos": 1,
+    "reconnect_backoff_s": "1-8",
+    "queue_max_size": 500,
+    "overflow_policy": "drop_oldest",
+    "dropped_overflow": 0,
+    "dup_coap_count": 0
+  },
+  "logger": {
+    "subscribe_qos": 2,
+    "granted_qos": "check_logger_status.json_on_server",
+    "clean_session": 0,
+    "client_id": "logger-g03"
+  },
+  "clock_check": {
+    "before": {
+      "samples": 10,
+      "rtt_min_ms": 7.461,
+      "offset_ms": -7.315,
+      "conservative_err_ms": 11.046,
+      "valid": true
+    },
+    "after": {
+      "samples": 10,
+      "rtt_min_ms": 6.05,
+      "offset_ms": -5.235,
+      "conservative_err_ms": 8.26,
+      "valid": true
+    },
+    "esp_sntp_sync_before": 12,
+    "esp_sntp_sync_after": 12,
+    "clock_step_esp": false,
+    "valid": true
+  },
+  "offload_disabled": {
+    "wlan0": true,
+    "eth0": true
+  },
+  "boot_before": 30883,
+  "boot_after": 30883,
+  "boot_changed": false,
+  "t_ctrl_start_ms": 1798200807668,
+  "t_window_start_ms": 1798200817683,
+  "t_window_end_ms": 1798201022193,
+  "t_tail_end_ms": 1798201053590,
+  "t_outage_start_ms": null,
+  "t_outage_end_ms": null,
+  "shuffle_seed": 202
+}

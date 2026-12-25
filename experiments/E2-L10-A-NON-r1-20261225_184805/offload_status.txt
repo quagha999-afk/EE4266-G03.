@@ -1,0 +1,10 @@
+=== wlan0 (rc=0, ok=True) ===
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+
+=== eth0 (rc=0, ok=True) ===
+tcp-segmentation-offload: off
+generic-segmentation-offload: off
+generic-receive-offload: off
+

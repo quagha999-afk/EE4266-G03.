@@ -1,0 +1,456 @@
+[0;32mI (845890) EE4266_NODE: CTRL_START run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=warmup count=200 interval_ms=1000 warmup_n=10[0m
+
+[0;32mI (845890) EE4266_NODE: MQTT_STOPPING t_ms=1798199291753[0m
+
+[0;32mI (846930) EE4266_NODE: COAP_SESSION_INIT ack_timeout=2 s max_retransmit=4 nstart=1[0m
+
+[0;32mI (846950) EE4266_NODE: NON_WARMUP seq=1 | mid=62402[0m
+
+[0;32mI (847970) EE4266_NODE: NON_WARMUP seq=2 | mid=62404[0m
+
+[0;32mI (848940) EE4266_NODE: NON_WARMUP seq=3 | mid=62406[0m
+
+[0;32mI (849970) EE4266_NODE: NON_WARMUP seq=4 | mid=62408[0m
+
+[0;32mI (850940) EE4266_NODE: NON_WARMUP seq=5 | mid=62410[0m
+
+[0;32mI (851970) EE4266_NODE: NON_WARMUP seq=6 | mid=62412[0m
+
+[0;32mI (852940) EE4266_NODE: NON_WARMUP seq=7 | mid=62414[0m
+
+[0;32mI (853990) EE4266_NODE: NON_WARMUP seq=8 | mid=62416[0m
+
+[0;32mI (854960) EE4266_NODE: NON_WARMUP seq=9 | mid=62418[0m
+
+[0;32mI (855930) EE4266_NODE: PHASE_RUN_START run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON t_ms=1798199301784[0m
+
+[0;32mI (855960) EE4266_NODE: NON_WARMUP seq=10 | mid=62420[0m
+
+[0;32mI (856990) EE4266_NODE: NON seq=1 | mid=62422 | t_gen=1798199302784 | t_start=1798199302835 | ok=1 fail=0[0m
+
+[0;32mI (857990) EE4266_NODE: NON seq=2 | mid=62424 | t_gen=1798199303784 | t_start=1798199303835 | ok=2 fail=0[0m
+
+[0;32mI (858980) EE4266_NODE: NON seq=3 | mid=62426 | t_gen=1798199304784 | t_start=1798199304825 | ok=3 fail=0[0m
+
+[0;32mI (859950) EE4266_NODE: NON seq=4 | mid=62428 | t_gen=1798199305784 | t_start=1798199305795 | ok=4 fail=0[0m
+
+[0;32mI (860980) EE4266_NODE: NON seq=5 | mid=62430 | t_gen=1798199306784 | t_start=1798199306825 | ok=5 fail=0[0m
+
+[0;32mI (861960) EE4266_NODE: NON seq=6 | mid=62432 | t_gen=1798199307784 | t_start=1798199307795 | ok=6 fail=0[0m
+
+[0;32mI (862980) EE4266_NODE: NON seq=7 | mid=62434 | t_gen=1798199308784 | t_start=1798199308835 | ok=7 fail=0[0m
+
+[0;32mI (863970) EE4266_NODE: NON seq=8 | mid=62436 | t_gen=1798199309784 | t_start=1798199309805 | ok=8 fail=0[0m
+
+[0;32mI (864940) EE4266_NODE: NON seq=9 | mid=62438 | t_gen=1798199310784 | t_start=1798199310785 | ok=9 fail=0[0m
+
+[0;32mI (865970) EE4266_NODE: NON seq=10 | mid=62440 | t_gen=1798199311784 | t_start=1798199311815 | ok=10 fail=0[0m
+
+[0;32mI (866940) EE4266_NODE: NON seq=11 | mid=62442 | t_gen=1798199312784 | t_start=1798199312785 | ok=11 fail=0[0m
+
+[0;32mI (867970) EE4266_NODE: NON seq=12 | mid=62444 | t_gen=1798199313784 | t_start=1798199313815 | ok=12 fail=0[0m
+
+[0;32mI (868940) EE4266_NODE: NON seq=13 | mid=62446 | t_gen=1798199314784 | t_start=1798199314785 | ok=13 fail=0[0m
+
+[0;32mI (869960) EE4266_NODE: NON seq=14 | mid=62448 | t_gen=1798199315784 | t_start=1798199315815 | ok=14 fail=0[0m
+
+[0;32mI (870940) EE4266_NODE: NON seq=15 | mid=62450 | t_gen=1798199316784 | t_start=1798199316785 | ok=15 fail=0[0m
+
+[0;32mI (871970) EE4266_NODE: NON seq=16 | mid=62452 | t_gen=1798199317784 | t_start=1798199317815 | ok=16 fail=0[0m
+
+[0;32mI (872940) EE4266_NODE: NON seq=17 | mid=62454 | t_gen=1798199318784 | t_start=1798199318785 | ok=17 fail=0[0m
+
+[0;32mI (873960) EE4266_NODE: NON seq=18 | mid=62456 | t_gen=1798199319784 | t_start=1798199319815 | ok=18 fail=0[0m
+
+[0;32mI (874940) EE4266_NODE: NON seq=19 | mid=62458 | t_gen=1798199320784 | t_start=1798199320785 | ok=19 fail=0[0m
+
+[0;32mI (875970) EE4266_NODE: NON seq=20 | mid=62460 | t_gen=1798199321784 | t_start=1798199321815 | ok=20 fail=0[0m
+
+[0;32mI (876940) EE4266_NODE: NON seq=21 | mid=62462 | t_gen=1798199322784 | t_start=1798199322785 | ok=21 fail=0[0m
+
+[0;32mI (877960) EE4266_NODE: NON seq=22 | mid=62464 | t_gen=1798199323784 | t_start=1798199323815 | ok=22 fail=0[0m
+
+[0;32mI (878940) EE4266_NODE: NON seq=23 | mid=62466 | t_gen=1798199324784 | t_start=1798199324785 | ok=23 fail=0[0m
+
+[0;32mI (879970) EE4266_NODE: NON seq=24 | mid=62468 | t_gen=1798199325784 | t_start=1798199325815 | ok=24 fail=0[0m
+
+[0;32mI (880940) EE4266_NODE: NON seq=25 | mid=62470 | t_gen=1798199326784 | t_start=1798199326785 | ok=25 fail=0[0m
+
+[0;32mI (881980) EE4266_NODE: NON seq=26 | mid=62472 | t_gen=1798199327784 | t_start=1798199327815 | ok=26 fail=0[0m
+
+[0;32mI (882960) EE4266_NODE: NON seq=27 | mid=62474 | t_gen=1798199328784 | t_start=1798199328795 | ok=27 fail=0[0m
+
+[0;32mI (883980) EE4266_NODE: NON seq=28 | mid=62476 | t_gen=1798199329784 | t_start=1798199329835 | ok=28 fail=0[0m
+
+[0;32mI (884960) EE4266_NODE: NON seq=29 | mid=62478 | t_gen=1798199330784 | t_start=1798199330805 | ok=29 fail=0[0m
+
+[0;32mI (885980) EE4266_NODE: NON seq=30 | mid=62480 | t_gen=1798199331784 | t_start=1798199331835 | ok=30 fail=0[0m
+
+[0;32mI (886970) EE4266_NODE: NON seq=31 | mid=62482 | t_gen=1798199332784 | t_start=1798199332805 | ok=31 fail=0[0m
+
+[0;32mI (887950) EE4266_NODE: NON seq=32 | mid=62484 | t_gen=1798199333784 | t_start=1798199333785 | ok=32 fail=0[0m
+
+[0;32mI (888960) EE4266_NODE: NON seq=33 | mid=62486 | t_gen=1798199334784 | t_start=1798199334815 | ok=33 fail=0[0m
+
+[0;32mI (889980) EE4266_NODE: NON seq=34 | mid=62488 | t_gen=1798199335784 | t_start=1798199335825 | ok=34 fail=0[0m
+
+[0;32mI (890980) EE4266_NODE: NON seq=35 | mid=62490 | t_gen=1798199336784 | t_start=1798199336815 | ok=35 fail=0[0m
+
+[0;32mI (891940) EE4266_NODE: NON seq=36 | mid=62492 | t_gen=1798199337784 | t_start=1798199337785 | ok=36 fail=0[0m
+
+[0;32mI (892960) EE4266_NODE: NON seq=37 | mid=62494 | t_gen=1798199338784 | t_start=1798199338805 | ok=37 fail=0[0m
+
+[0;32mI (893980) EE4266_NODE: NON seq=38 | mid=62496 | t_gen=1798199339784 | t_start=1798199339835 | ok=38 fail=0[0m
+
+[0;32mI (894960) EE4266_NODE: NON seq=39 | mid=62498 | t_gen=1798199340784 | t_start=1798199340805 | ok=39 fail=0[0m
+
+[0;32mI (896000) EE4266_NODE: NON seq=40 | mid=62500 | t_gen=1798199341784 | t_start=1798199341835 | ok=40 fail=0[0m
+
+[0;32mI (896960) EE4266_NODE: NON seq=41 | mid=62502 | t_gen=1798199342784 | t_start=1798199342815 | ok=41 fail=0[0m
+
+[0;32mI (897940) EE4266_NODE: NON seq=42 | mid=62504 | t_gen=1798199343784 | t_start=1798199343785 | ok=42 fail=0[0m
+
+[0;32mI (898970) EE4266_NODE: NON seq=43 | mid=62506 | t_gen=1798199344784 | t_start=1798199344815 | ok=43 fail=0[0m
+
+[0;32mI (899940) EE4266_NODE: NON seq=44 | mid=62508 | t_gen=1798199345784 | t_start=1798199345785 | ok=44 fail=0[0m
+
+[0;32mI (900980) EE4266_NODE: NON seq=45 | mid=62510 | t_gen=1798199346784 | t_start=1798199346815 | ok=45 fail=0[0m
+
+[0;32mI (901940) EE4266_NODE: NON seq=46 | mid=62512 | t_gen=1798199347784 | t_start=1798199347795 | ok=46 fail=0[0m
+
+[0;32mI (902980) EE4266_NODE: NON seq=47 | mid=62514 | t_gen=1798199348784 | t_start=1798199348825 | ok=47 fail=0[0m
+
+[0;32mI (903940) EE4266_NODE: NON seq=48 | mid=62516 | t_gen=1798199349784 | t_start=1798199349795 | ok=48 fail=0[0m
+
+[0;32mI (904980) EE4266_NODE: NON seq=49 | mid=62518 | t_gen=1798199350784 | t_start=1798199350825 | ok=49 fail=0[0m
+
+[0;32mI (905940) EE4266_NODE: NON seq=50 | mid=62520 | t_gen=1798199351784 | t_start=1798199351795 | ok=50 fail=0[0m
+
+[0;32mI (906990) EE4266_NODE: NON seq=51 | mid=62522 | t_gen=1798199352784 | t_start=1798199352825 | ok=51 fail=0[0m
+
+[0;32mI (907960) EE4266_NODE: NON seq=52 | mid=62524 | t_gen=1798199353784 | t_start=1798199353805 | ok=52 fail=0[0m
+
+[0;32mI (908980) EE4266_NODE: NON seq=53 | mid=62526 | t_gen=1798199354784 | t_start=1798199354835 | ok=53 fail=0[0m
+
+[0;32mI (909960) EE4266_NODE: NON seq=54 | mid=62528 | t_gen=1798199355784 | t_start=1798199355805 | ok=54 fail=0[0m
+
+[0;32mI (910990) EE4266_NODE: NON seq=55 | mid=62530 | t_gen=1798199356784 | t_start=1798199356835 | ok=55 fail=0[0m
+
+[0;32mI (911970) EE4266_NODE: NON seq=56 | mid=62532 | t_gen=1798199357784 | t_start=1798199357805 | ok=56 fail=0[0m
+
+[0;32mI (912940) EE4266_NODE: NON seq=57 | mid=62534 | t_gen=1798199358784 | t_start=1798199358785 | ok=57 fail=0[0m
+
+[0;32mI (913970) EE4266_NODE: NON seq=58 | mid=62536 | t_gen=1798199359784 | t_start=1798199359815 | ok=58 fail=0[0m
+
+[0;32mI (914940) EE4266_NODE: NON seq=59 | mid=62538 | t_gen=1798199360784 | t_start=1798199360785 | ok=59 fail=0[0m
+
+[0;32mI (915980) EE4266_NODE: NON seq=60 | mid=62540 | t_gen=1798199361784 | t_start=1798199361815 | ok=60 fail=0[0m
+
+[0;32mI (916960) EE4266_NODE: NON seq=61 | mid=62542 | t_gen=1798199362784 | t_start=1798199362795 | ok=61 fail=0[0m
+
+[0;32mI (917990) EE4266_NODE: NON seq=62 | mid=62544 | t_gen=1798199363784 | t_start=1798199363835 | ok=62 fail=0[0m
+
+[0;32mI (918960) EE4266_NODE: NON seq=63 | mid=62546 | t_gen=1798199364784 | t_start=1798199364805 | ok=63 fail=0[0m
+
+[0;32mI (920000) EE4266_NODE: NON seq=64 | mid=62548 | t_gen=1798199365784 | t_start=1798199365835 | ok=64 fail=0[0m
+
+[0;32mI (920980) EE4266_NODE: NON seq=65 | mid=62550 | t_gen=1798199366784 | t_start=1798199366815 | ok=65 fail=0[0m
+
+[0;32mI (921950) EE4266_NODE: NON seq=66 | mid=62552 | t_gen=1798199367784 | t_start=1798199367795 | ok=66 fail=0[0m
+
+[0;32mI (922970) EE4266_NODE: NON seq=67 | mid=62554 | t_gen=1798199368784 | t_start=1798199368825 | ok=67 fail=0[0m
+
+[0;32mI (923950) EE4266_NODE: NON seq=68 | mid=62556 | t_gen=1798199369784 | t_start=1798199369795 | ok=68 fail=0[0m
+
+[0;32mI (924980) EE4266_NODE: NON seq=69 | mid=62558 | t_gen=1798199370784 | t_start=1798199370825 | ok=69 fail=0[0m
+
+[0;32mI (925950) EE4266_NODE: NON seq=70 | mid=62560 | t_gen=1798199371784 | t_start=1798199371795 | ok=70 fail=0[0m
+
+[0;32mI (926980) EE4266_NODE: NON seq=71 | mid=62562 | t_gen=1798199372784 | t_start=1798199372825 | ok=71 fail=0[0m
+
+[0;32mI (927950) EE4266_NODE: NON seq=72 | mid=62564 | t_gen=1798199373784 | t_start=1798199373795 | ok=72 fail=0[0m
+
+[0;32mI (928980) EE4266_NODE: NON seq=73 | mid=62566 | t_gen=1798199374784 | t_start=1798199374825 | ok=73 fail=0[0m
+
+[0;32mI (929950) EE4266_NODE: NON seq=74 | mid=62568 | t_gen=1798199375784 | t_start=1798199375795 | ok=74 fail=0[0m
+
+[0;32mI (930990) EE4266_NODE: NON seq=75 | mid=62570 | t_gen=1798199376784 | t_start=1798199376825 | ok=75 fail=0[0m
+
+[0;32mI (931960) EE4266_NODE: NON seq=76 | mid=62572 | t_gen=1798199377784 | t_start=1798199377805 | ok=76 fail=0[0m
+
+[0;32mI (933000) EE4266_NODE: NON seq=77 | mid=62574 | t_gen=1798199378784 | t_start=1798199378835 | ok=77 fail=0[0m
+
+[0;32mI (933970) EE4266_NODE: NON seq=78 | mid=62576 | t_gen=1798199379784 | t_start=1798199379815 | ok=78 fail=0[0m
+
+[0;32mI (934940) EE4266_NODE: NON seq=79 | mid=62578 | t_gen=1798199380784 | t_start=1798199380785 | ok=79 fail=0[0m
+
+[0;32mI (935970) EE4266_NODE: NON seq=80 | mid=62580 | t_gen=1798199381784 | t_start=1798199381815 | ok=80 fail=0[0m
+
+[0;32mI (936940) EE4266_NODE: NON seq=81 | mid=62582 | t_gen=1798199382784 | t_start=1798199382785 | ok=81 fail=0[0m
+
+[0;32mI (937970) EE4266_NODE: NON seq=82 | mid=62584 | t_gen=1798199383784 | t_start=1798199383815 | ok=82 fail=0[0m
+
+[0;32mI (938940) EE4266_NODE: NON seq=83 | mid=62586 | t_gen=1798199384784 | t_start=1798199384785 | ok=83 fail=0[0m
+
+[0;32mI (939970) EE4266_NODE: NON seq=84 | mid=62588 | t_gen=1798199385784 | t_start=1798199385815 | ok=84 fail=0[0m
+
+[0;32mI (940940) EE4266_NODE: NON seq=85 | mid=62590 | t_gen=1798199386784 | t_start=1798199386785 | ok=85 fail=0[0m
+
+[0;32mI (941970) EE4266_NODE: NON seq=86 | mid=62592 | t_gen=1798199387784 | t_start=1798199387815 | ok=86 fail=0[0m
+
+[0;32mI (942940) EE4266_NODE: NON seq=87 | mid=62594 | t_gen=1798199388784 | t_start=1798199388785 | ok=87 fail=0[0m
+
+[0;32mI (943970) EE4266_NODE: NON seq=88 | mid=62596 | t_gen=1798199389784 | t_start=1798199389815 | ok=88 fail=0[0m
+
+[0;32mI (944950) EE4266_NODE: NON seq=89 | mid=62598 | t_gen=1798199390784 | t_start=1798199390785 | ok=89 fail=0[0m
+
+[0;32mI (946000) EE4266_NODE: NON seq=90 | mid=62600 | t_gen=1798199391784 | t_start=1798199391835 | ok=90 fail=0[0m
+
+[0;32mI (946970) EE4266_NODE: NON seq=91 | mid=62602 | t_gen=1798199392784 | t_start=1798199392815 | ok=91 fail=0[0m
+
+[0;32mI (947940) EE4266_NODE: NON seq=92 | mid=62604 | t_gen=1798199393784 | t_start=1798199393785 | ok=92 fail=0[0m
+
+[0;32mI (948980) EE4266_NODE: NON seq=93 | mid=62606 | t_gen=1798199394784 | t_start=1798199394815 | ok=93 fail=0[0m
+
+[0;32mI (949950) EE4266_NODE: NON seq=94 | mid=62608 | t_gen=1798199395784 | t_start=1798199395795 | ok=94 fail=0[0m
+
+[0;32mI (950990) EE4266_NODE: NON seq=95 | mid=62610 | t_gen=1798199396784 | t_start=1798199396825 | ok=95 fail=0[0m
+
+[0;32mI (951960) EE4266_NODE: NON seq=96 | mid=62612 | t_gen=1798199397784 | t_start=1798199397805 | ok=96 fail=0[0m
+
+[0;32mI (952990) EE4266_NODE: NON seq=97 | mid=62614 | t_gen=1798199398784 | t_start=1798199398835 | ok=97 fail=0[0m
+
+[0;32mI (953960) EE4266_NODE: NON seq=98 | mid=62616 | t_gen=1798199399784 | t_start=1798199399805 | ok=98 fail=0[0m
+
+[0;32mI (954990) EE4266_NODE: NON seq=99 | mid=62618 | t_gen=1798199400784 | t_start=1798199400835 | ok=99 fail=0[0m
+
+[0;32mI (955960) EE4266_NODE: NON seq=100 | mid=62620 | t_gen=1798199401784 | t_start=1798199401805 | ok=100 fail=0[0m
+
+[0;32mI (956990) EE4266_NODE: NON seq=101 | mid=62622 | t_gen=1798199402784 | t_start=1798199402835 | ok=101 fail=0[0m
+
+[0;32mI (957960) EE4266_NODE: NON seq=102 | mid=62624 | t_gen=1798199403784 | t_start=1798199403805 | ok=102 fail=0[0m
+
+[0;32mI (958990) EE4266_NODE: NON seq=103 | mid=62626 | t_gen=1798199404784 | t_start=1798199404835 | ok=103 fail=0[0m
+
+[0;32mI (959960) EE4266_NODE: NON seq=104 | mid=62628 | t_gen=1798199405784 | t_start=1798199405805 | ok=104 fail=0[0m
+
+[0;32mI (960990) EE4266_NODE: NON seq=105 | mid=62630 | t_gen=1798199406784 | t_start=1798199406835 | ok=105 fail=0[0m
+
+[0;32mI (961960) EE4266_NODE: NON seq=106 | mid=62632 | t_gen=1798199407784 | t_start=1798199407805 | ok=106 fail=0[0m
+
+[0;32mI (962990) EE4266_NODE: NON seq=107 | mid=62634 | t_gen=1798199408784 | t_start=1798199408835 | ok=107 fail=0[0m
+
+[0;32mI (963960) EE4266_NODE: NON seq=108 | mid=62636 | t_gen=1798199409784 | t_start=1798199409805 | ok=108 fail=0[0m
+
+[0;32mI (964990) EE4266_NODE: NON seq=109 | mid=62638 | t_gen=1798199410784 | t_start=1798199410835 | ok=109 fail=0[0m
+
+[0;32mI (965960) EE4266_NODE: NON seq=110 | mid=62640 | t_gen=1798199411784 | t_start=1798199411805 | ok=110 fail=0[0m
+
+[0;32mI (966990) EE4266_NODE: NON seq=111 | mid=62642 | t_gen=1798199412784 | t_start=1798199412835 | ok=111 fail=0[0m
+
+[0;32mI (967960) EE4266_NODE: NON seq=112 | mid=62644 | t_gen=1798199413784 | t_start=1798199413805 | ok=112 fail=0[0m
+
+[0;32mI (969000) EE4266_NODE: NON seq=113 | mid=62646 | t_gen=1798199414784 | t_start=1798199414835 | ok=113 fail=0[0m
+
+[0;32mI (969970) EE4266_NODE: NON seq=114 | mid=62648 | t_gen=1798199415784 | t_start=1798199415815 | ok=114 fail=0[0m
+
+[0;32mI (970940) EE4266_NODE: NON seq=115 | mid=62650 | t_gen=1798199416784 | t_start=1798199416785 | ok=115 fail=0[0m
+
+[0;32mI (971970) EE4266_NODE: NON seq=116 | mid=62652 | t_gen=1798199417784 | t_start=1798199417815 | ok=116 fail=0[0m
+
+[0;32mI (972950) EE4266_NODE: NON seq=117 | mid=62654 | t_gen=1798199418784 | t_start=1798199418785 | ok=117 fail=0[0m
+
+[0;32mI (973980) EE4266_NODE: NON seq=118 | mid=62656 | t_gen=1798199419784 | t_start=1798199419825 | ok=118 fail=0[0m
+
+[0;32mI (974950) EE4266_NODE: NON seq=119 | mid=62658 | t_gen=1798199420784 | t_start=1798199420795 | ok=119 fail=0[0m
+
+[0;32mI (975980) EE4266_NODE: NON seq=120 | mid=62660 | t_gen=1798199421784 | t_start=1798199421825 | ok=120 fail=0[0m
+
+[0;32mI (976950) EE4266_NODE: NON seq=121 | mid=62662 | t_gen=1798199422784 | t_start=1798199422795 | ok=121 fail=0[0m
+
+[0;32mI (977980) EE4266_NODE: NON seq=122 | mid=62664 | t_gen=1798199423784 | t_start=1798199423825 | ok=122 fail=0[0m
+
+[0;32mI (978950) EE4266_NODE: NON seq=123 | mid=62666 | t_gen=1798199424784 | t_start=1798199424795 | ok=123 fail=0[0m
+
+[0;32mI (979980) EE4266_NODE: NON seq=124 | mid=62668 | t_gen=1798199425784 | t_start=1798199425825 | ok=124 fail=0[0m
+
+[0;32mI (980950) EE4266_NODE: NON seq=125 | mid=62670 | t_gen=1798199426784 | t_start=1798199426795 | ok=125 fail=0[0m
+
+[0;32mI (981980) EE4266_NODE: NON seq=126 | mid=62672 | t_gen=1798199427784 | t_start=1798199427825 | ok=126 fail=0[0m
+
+[0;32mI (982960) EE4266_NODE: NON seq=127 | mid=62674 | t_gen=1798199428784 | t_start=1798199428795 | ok=127 fail=0[0m
+
+[0;32mI (983950) EE4266_NODE: NON seq=128 | mid=62676 | t_gen=1798199429784 | t_start=1798199429785 | ok=128 fail=0[0m
+
+[0;32mI (984980) EE4266_NODE: NON seq=129 | mid=62678 | t_gen=1798199430784 | t_start=1798199430825 | ok=129 fail=0[0m
+
+[0;32mI (985960) EE4266_NODE: NON seq=130 | mid=62680 | t_gen=1798199431784 | t_start=1798199431795 | ok=130 fail=0[0m
+
+[0;32mI (987000) EE4266_NODE: NON seq=131 | mid=62682 | t_gen=1798199432784 | t_start=1798199432835 | ok=131 fail=0[0m
+
+[0;32mI (987970) EE4266_NODE: NON seq=132 | mid=62684 | t_gen=1798199433784 | t_start=1798199433815 | ok=132 fail=0[0m
+
+[0;32mI (988940) EE4266_NODE: NON seq=133 | mid=62686 | t_gen=1798199434784 | t_start=1798199434785 | ok=133 fail=0[0m
+
+[0;32mI (989970) EE4266_NODE: NON seq=134 | mid=62688 | t_gen=1798199435784 | t_start=1798199435815 | ok=134 fail=0[0m
+
+[0;32mI (990940) EE4266_NODE: NON seq=135 | mid=62690 | t_gen=1798199436784 | t_start=1798199436785 | ok=135 fail=0[0m
+
+[0;32mI (991970) EE4266_NODE: NON seq=136 | mid=62692 | t_gen=1798199437784 | t_start=1798199437815 | ok=136 fail=0[0m
+
+[0;32mI (992940) EE4266_NODE: NON seq=137 | mid=62694 | t_gen=1798199438784 | t_start=1798199438785 | ok=137 fail=0[0m
+
+[0;32mI (993970) EE4266_NODE: NON seq=138 | mid=62696 | t_gen=1798199439784 | t_start=1798199439815 | ok=138 fail=0[0m
+
+[0;32mI (994940) EE4266_NODE: NON seq=139 | mid=62698 | t_gen=1798199440784 | t_start=1798199440785 | ok=139 fail=0[0m
+
+[0;32mI (995970) EE4266_NODE: NON seq=140 | mid=62700 | t_gen=1798199441784 | t_start=1798199441815 | ok=140 fail=0[0m
+
+[0;32mI (996940) EE4266_NODE: NON seq=141 | mid=62702 | t_gen=1798199442784 | t_start=1798199442785 | ok=141 fail=0[0m
+
+[0;32mI (997970) EE4266_NODE: NON seq=142 | mid=62704 | t_gen=1798199443784 | t_start=1798199443815 | ok=142 fail=0[0m
+
+[0;32mI (998940) EE4266_NODE: NON seq=143 | mid=62706 | t_gen=1798199444784 | t_start=1798199444785 | ok=143 fail=0[0m
+
+[0;32mI (999970) EE4266_NODE: NON seq=144 | mid=62708 | t_gen=1798199445784 | t_start=1798199445815 | ok=144 fail=0[0m
+
+[0;32mI (1000950) EE4266_NODE: NON seq=145 | mid=62710 | t_gen=1798199446784 | t_start=1798199446785 | ok=145 fail=0[0m
+
+[0;32mI (1001950) EE4266_NODE: NON seq=146 | mid=62712 | t_gen=1798199447784 | t_start=1798199447795 | ok=146 fail=0[0m
+
+[0;32mI (1002970) EE4266_NODE: NON seq=147 | mid=62714 | t_gen=1798199448784 | t_start=1798199448825 | ok=147 fail=0[0m
+
+[0;32mI (1003960) EE4266_NODE: NON seq=148 | mid=62716 | t_gen=1798199449784 | t_start=1798199449795 | ok=148 fail=0[0m
+
+[0;32mI (1005000) EE4266_NODE: NON seq=149 | mid=62718 | t_gen=1798199450784 | t_start=1798199450835 | ok=149 fail=0[0m
+
+[0;32mI (1005970) EE4266_NODE: NON seq=150 | mid=62720 | t_gen=1798199451784 | t_start=1798199451825 | ok=150 fail=0[0m
+
+[0;32mI (1006950) EE4266_NODE: NON seq=151 | mid=62722 | t_gen=1798199452784 | t_start=1798199452795 | ok=151 fail=0[0m
+
+[0;32mI (1007970) EE4266_NODE: NON seq=152 | mid=62724 | t_gen=1798199453784 | t_start=1798199453825 | ok=152 fail=0[0m
+
+[0;32mI (1008960) EE4266_NODE: NON seq=153 | mid=62726 | t_gen=1798199454784 | t_start=1798199454795 | ok=153 fail=0[0m
+
+[0;32mI (1009930) EE4266_NODE: NON seq=154 | mid=62728 | t_gen=1798199455784 | t_start=1798199455785 | ok=154 fail=0[0m
+
+[0;32mI (1010970) EE4266_NODE: NON seq=155 | mid=62730 | t_gen=1798199456784 | t_start=1798199456815 | ok=155 fail=0[0m
+
+[0;32mI (1011940) EE4266_NODE: NON seq=156 | mid=62732 | t_gen=1798199457784 | t_start=1798199457785 | ok=156 fail=0[0m
+
+[0;32mI (1012970) EE4266_NODE: NON seq=157 | mid=62734 | t_gen=1798199458784 | t_start=1798199458815 | ok=157 fail=0[0m
+
+[0;32mI (1013940) EE4266_NODE: NON seq=158 | mid=62736 | t_gen=1798199459784 | t_start=1798199459785 | ok=158 fail=0[0m
+
+[0;32mI (1014980) EE4266_NODE: NON seq=159 | mid=62738 | t_gen=1798199460784 | t_start=1798199460815 | ok=159 fail=0[0m
+
+[0;32mI (1015950) EE4266_NODE: NON seq=160 | mid=62740 | t_gen=1798199461784 | t_start=1798199461795 | ok=160 fail=0[0m
+
+[0;32mI (1016970) EE4266_NODE: NON seq=161 | mid=62742 | t_gen=1798199462784 | t_start=1798199462825 | ok=161 fail=0[0m
+
+[0;32mI (1017960) EE4266_NODE: NON seq=162 | mid=62744 | t_gen=1798199463784 | t_start=1798199463795 | ok=162 fail=0[0m
+
+[0;32mI (1018990) EE4266_NODE: NON seq=163 | mid=62746 | t_gen=1798199464784 | t_start=1798199464835 | ok=163 fail=0[0m
+
+[0;32mI (1019970) EE4266_NODE: NON seq=164 | mid=62748 | t_gen=1798199465784 | t_start=1798199465805 | ok=164 fail=0[0m
+
+[0;32mI (1020930) EE4266_NODE: NON seq=165 | mid=62750 | t_gen=1798199466784 | t_start=1798199466785 | ok=165 fail=0[0m
+
+[0;32mI (1021970) EE4266_NODE: NON seq=166 | mid=62752 | t_gen=1798199467784 | t_start=1798199467815 | ok=166 fail=0[0m
+
+[0;32mI (1022940) EE4266_NODE: NON seq=167 | mid=62754 | t_gen=1798199468784 | t_start=1798199468785 | ok=167 fail=0[0m
+
+[0;32mI (1023970) EE4266_NODE: NON seq=168 | mid=62756 | t_gen=1798199469784 | t_start=1798199469815 | ok=168 fail=0[0m
+
+[0;32mI (1024950) EE4266_NODE: NON seq=169 | mid=62758 | t_gen=1798199470784 | t_start=1798199470785 | ok=169 fail=0[0m
+
+[0;32mI (1025990) EE4266_NODE: NON seq=170 | mid=62760 | t_gen=1798199471784 | t_start=1798199471825 | ok=170 fail=0[0m
+
+[0;32mI (1026970) EE4266_NODE: NON seq=171 | mid=62762 | t_gen=1798199472784 | t_start=1798199472805 | ok=171 fail=0[0m
+
+[0;32mI (1027930) EE4266_NODE: NON seq=172 | mid=62764 | t_gen=1798199473784 | t_start=1798199473785 | ok=172 fail=0[0m
+
+[0;32mI (1028980) EE4266_NODE: NON seq=173 | mid=62766 | t_gen=1798199474784 | t_start=1798199474815 | ok=173 fail=0[0m
+
+[0;32mI (1029950) EE4266_NODE: NON seq=174 | mid=62768 | t_gen=1798199475784 | t_start=1798199475795 | ok=174 fail=0[0m
+
+[0;32mI (1030970) EE4266_NODE: NON seq=175 | mid=62770 | t_gen=1798199476784 | t_start=1798199476825 | ok=175 fail=0[0m
+
+[0;32mI (1031950) EE4266_NODE: NON seq=176 | mid=62772 | t_gen=1798199477784 | t_start=1798199477795 | ok=176 fail=0[0m
+
+[0;32mI (1032990) EE4266_NODE: NON seq=177 | mid=62774 | t_gen=1798199478784 | t_start=1798199478825 | ok=177 fail=0[0m
+
+[0;32mI (1033960) EE4266_NODE: NON seq=178 | mid=62776 | t_gen=1798199479784 | t_start=1798199479805 | ok=178 fail=0[0m
+
+[0;32mI (1034990) EE4266_NODE: NON seq=179 | mid=62778 | t_gen=1798199480784 | t_start=1798199480835 | ok=179 fail=0[0m
+
+[0;32mI (1035970) EE4266_NODE: NON seq=180 | mid=62780 | t_gen=1798199481784 | t_start=1798199481805 | ok=180 fail=0[0m
+
+[0;32mI (1036940) EE4266_NODE: NON seq=181 | mid=62782 | t_gen=1798199482784 | t_start=1798199482785 | ok=181 fail=0[0m
+
+[0;32mI (1037970) EE4266_NODE: NON seq=182 | mid=62784 | t_gen=1798199483784 | t_start=1798199483815 | ok=182 fail=0[0m
+
+[0;32mI (1038950) EE4266_NODE: NON seq=183 | mid=62786 | t_gen=1798199484784 | t_start=1798199484785 | ok=183 fail=0[0m
+
+[0;32mI (1039970) EE4266_NODE: NON seq=184 | mid=62788 | t_gen=1798199485784 | t_start=1798199485825 | ok=184 fail=0[0m
+
+[0;32mI (1040950) EE4266_NODE: NON seq=185 | mid=62790 | t_gen=1798199486784 | t_start=1798199486795 | ok=185 fail=0[0m
+
+[0;32mI (1041970) EE4266_NODE: NON seq=186 | mid=62792 | t_gen=1798199487784 | t_start=1798199487825 | ok=186 fail=0[0m
+
+[0;32mI (1042950) EE4266_NODE: NON seq=187 | mid=62794 | t_gen=1798199488784 | t_start=1798199488795 | ok=187 fail=0[0m
+
+[0;32mI (1043980) EE4266_NODE: NON seq=188 | mid=62796 | t_gen=1798199489784 | t_start=1798199489825 | ok=188 fail=0[0m
+
+[0;32mI (1044950) EE4266_NODE: NON seq=189 | mid=62798 | t_gen=1798199490784 | t_start=1798199490795 | ok=189 fail=0[0m
+
+[0;32mI (1045980) EE4266_NODE: NON seq=190 | mid=62800 | t_gen=1798199491784 | t_start=1798199491825 | ok=190 fail=0[0m
+
+[0;32mI (1046950) EE4266_NODE: NON seq=191 | mid=62802 | t_gen=1798199492784 | t_start=1798199492795 | ok=191 fail=0[0m
+
+[0;32mI (1047980) EE4266_NODE: NON seq=192 | mid=62804 | t_gen=1798199493784 | t_start=1798199493825 | ok=192 fail=0[0m
+
+[0;32mI (1048950) EE4266_NODE: NON seq=193 | mid=62806 | t_gen=1798199494784 | t_start=1798199494795 | ok=193 fail=0[0m
+
+[0;32mI (1049980) EE4266_NODE: NON seq=194 | mid=62808 | t_gen=1798199495784 | t_start=1798199495825 | ok=194 fail=0[0m
+
+[0;32mI (1050960) EE4266_NODE: NON seq=195 | mid=62810 | t_gen=1798199496784 | t_start=1798199496795 | ok=195 fail=0[0m
+
+[0;32mI (1051990) EE4266_NODE: NON seq=196 | mid=62812 | t_gen=1798199497784 | t_start=1798199497835 | ok=196 fail=0[0m
+
+[0;32mI (1052960) EE4266_NODE: NON seq=197 | mid=62814 | t_gen=1798199498784 | t_start=1798199498805 | ok=197 fail=0[0m
+
+[0;32mI (1054000) EE4266_NODE: NON seq=198 | mid=62816 | t_gen=1798199499784 | t_start=1798199499835 | ok=198 fail=0[0m
+
+[0;32mI (1054970) EE4266_NODE: NON seq=199 | mid=62818 | t_gen=1798199500784 | t_start=1798199500815 | ok=199 fail=0[0m
+
+[0;32mI (1055910) EE4266_NODE: STATS_QUERY run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=run boot=30883 generated=199 enqueued=199 dropped_src=0 send_ok=199 send_fail=0 max_q_len=1 q_len=0 sntp_sync_count=6 t_ms=1798199501773[0m
+
+[0;32mI (1055930) EE4266_NODE: GEN_DONE run=E2-L10-A-NON-r1-20261225_184805 generated=200 enqueued=200 dropped_src=0 t_ms=1798199501785[0m
+
+[0;32mI (1055950) EE4266_NODE: NON seq=200 | mid=62820 | t_gen=1798199501784 | t_start=1798199501786 | ok=200 fail=0[0m
+
+[0;32mI (1055950) EE4266_NODE: RUN_SEND_QUEUE_EMPTY run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=1 q_len=0 sntp_sync_count=6 t_ms=1798199501806[0m
+
+[0;32mI (1057960) EE4266_NODE: STATS_QUERY run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=1 q_len=0 sntp_sync_count=6 t_ms=1798199503817[0m
+
+[0;32mI (1060260) EE4266_NODE: STATS_QUERY run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=1 q_len=0 sntp_sync_count=6 t_ms=1798199506115[0m
+
+[0;32mI (1091570) EE4266_NODE: CTRL_SNTP_SYNC restarted=1 count_before=6 t_ms=1798199537426[0m
+
+[0;32mI (1091840) EE4266_NODE: STATS_QUERY run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=1 q_len=0 sntp_sync_count=6 t_ms=1798199537694[0m
+
+[0;32mI (1091940) EE4266_NODE: SNTP_SYNC count=7 t_now=1798199537797 ms[0m
+
+[0;32mI (1092110) EE4266_NODE: STATS_QUERY run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199537968[0m
+
+[0;32mI (1092190) EE4266_NODE: STATS_QUERY run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199538046[0m
+
+[0;32mI (1093400) EE4266_NODE: MQTT_STARTED client_id=g03-esp32-1 keep_alive=30 rto_ms=10000 outbox_expiry_ms=360000[0m
+
+[0;32mI (1093420) EE4266_NODE: MQTT_CONNECTED t_ms=1798199539272 session_present=1[0m
+
+[0;32mI (1093430) EE4266_NODE: MQTT_PUBLISHED msg_id=25749 t_done=1798199539282[0m
+
+[0;32mI (1093660) EE4266_NODE: STATS_QUERY run=E2-L10-A-NON-r1-20261225_184805 mode=A-NON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199539517[0m
+

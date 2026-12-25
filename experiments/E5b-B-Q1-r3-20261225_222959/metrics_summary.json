@@ -1,0 +1,73 @@
+{
+  "run_id": "E5b-B-Q1-r3-20261225_222959",
+  "experiment": "E5b",
+  "mode": "B-Q1",
+  "samples_target": 200,
+  "generated": 200,
+  "gen_ratio": 1.0,
+  "unique_in_window": 199,
+  "delivery_ratio": 0.995,
+  "loss_pct": 0.5,
+  "late_samples": 0,
+  "dup_to_logger": 2,
+  "dup_flag_count": 0,
+  "dup_after_app_dedup": 0,
+  "e2e_latency_ms": {
+    "count": 199,
+    "min": 7.0,
+    "p50": 53.0,
+    "p95": 143196.0,
+    "max": 225300.0,
+    "neg_count": 0
+  },
+  "src_wait_ms": {
+    "count": 0,
+    "min": null,
+    "p50": null,
+    "p95": null,
+    "max": null,
+    "neg_count": 0
+  },
+  "bridge_proc_ms": {
+    "count": 0,
+    "min": null,
+    "p50": null,
+    "p95": null,
+    "max": null,
+    "neg_count": 0
+  },
+  "bridge_max_q_len": 0,
+  "payload_bytes_unique": 20589,
+  "goodput_Bps": 102.945,
+  "completion_time_s": 303.256,
+  "pcap_wifi": {
+    "exists": true,
+    "ip_bytes": 56295,
+    "packets": 633,
+    "max_frame_len": 500,
+    "over_1514": 0
+  },
+  "pcap_up": {
+    "exists": true,
+    "ip_bytes": 56337,
+    "packets": 657,
+    "max_frame_len": 201,
+    "over_1514": 0
+  },
+  "overhead_wifi": 2.7342,
+  "overhead_up": 2.7363,
+  "esp32_counters": {
+    "generated": 200,
+    "enqueued": 200,
+    "dropped_src": 0,
+    "send_ok": 199,
+    "send_fail": 1,
+    "max_q_len": 10
+  },
+  "validity": {
+    "boot_consistent": true,
+    "clock_valid": true,
+    "offload_ok": true,
+    "max_frame_le_1514": true
+  }
+}

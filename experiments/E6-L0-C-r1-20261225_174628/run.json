@@ -1,0 +1,91 @@
+{
+  "run_id": "E6-L0-C-r1-20261225_174628",
+  "experiment": "E6-L0",
+  "mode": "C",
+  "rep": 1,
+  "samples_target": 200,
+  "interval_s": 1.0,
+  "warmup_s": 10,
+  "drain_max_s": 30,
+  "tail_s": 10,
+  "uplink": "ethernet",
+  "interfaces": {
+    "wifi": "wlan0",
+    "up": "eth0"
+  },
+  "esp_ip": "10.42.0.99",
+  "netem": {
+    "wlan0": {
+      "egress": "none",
+      "ingress": "none"
+    },
+    "eth0": {
+      "egress": "none",
+      "ingress": "none"
+    }
+  },
+  "mqtt_esp32": {
+    "clean_session": 0,
+    "client_id": "g03-esp32-1",
+    "keep_alive_s": 30,
+    "outbox_expiry_ms": 360000,
+    "message_retransmit_timeout_ms": 10000,
+    "auto_reconnect": true
+  },
+  "coap_esp32": {
+    "ack_timeout_s": 2,
+    "max_retransmit": 4,
+    "nstart": 1
+  },
+  "bridge_mqtt": {
+    "clean_session": 0,
+    "client_id": "bridge-g03",
+    "publish_qos": 1,
+    "subscribe_cmd_qos": 1,
+    "reconnect_backoff_s": "1-8",
+    "queue_max_size": 500,
+    "overflow_policy": "drop_oldest",
+    "dropped_overflow": 0,
+    "dup_coap_count": 0
+  },
+  "logger": {
+    "subscribe_qos": 2,
+    "granted_qos": "check_logger_status.json_on_server",
+    "clean_session": 0,
+    "client_id": "logger-g03"
+  },
+  "clock_check": {
+    "before": {
+      "samples": 10,
+      "rtt_min_ms": 7.502,
+      "offset_ms": 0.529,
+      "conservative_err_ms": 4.28,
+      "valid": true
+    },
+    "after": {
+      "samples": 10,
+      "rtt_min_ms": 6.039,
+      "offset_ms": 3.166,
+      "conservative_err_ms": 6.185,
+      "valid": true
+    },
+    "esp_sntp_sync_before": 7,
+    "esp_sntp_sync_after": 7,
+    "clock_step_esp": false,
+    "valid": true
+  },
+  "offload_disabled": {
+    "wlan0": true,
+    "eth0": true
+  },
+  "boot_before": 30818,
+  "boot_after": 30818,
+  "boot_changed": false,
+  "t_ctrl_start_ms": 1798195592506,
+  "t_window_start_ms": 1798195592526,
+  "t_window_end_ms": 1798195817526,
+  "t_tail_end_ms": 1798195828912,
+  "t_outage_start_ms": null,
+  "t_outage_end_ms": null,
+  "shuffle_seed": null
+}

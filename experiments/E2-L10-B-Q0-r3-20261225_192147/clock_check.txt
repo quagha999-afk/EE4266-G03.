@@ -1,0 +1,57 @@
+=== BEFORE ===
+{
+  "samples": 10,
+  "rtt_min_ms": 6.328,
+  "offset_ms": -0.268,
+  "conservative_err_ms": 3.432,
+  "valid": true
+}
+
+=== chronyc tracking (rc=0) ===
+Reference ID    : 7F7F0101 ()
+Stratum         : 10
+Ref time (UTC)  : Fri Dec 25 12:21:11 2026
+System time     : 0.000000000 seconds fast of NTP time
+Last offset     : +0.000000000 seconds
+RMS offset      : 0.000000000 seconds
+Frequency       : 0.000 ppm slow
+Residual freq   : +0.000 ppm
+Skew            : 0.000 ppm
+Root delay      : 0.000000000 seconds
+Root dispersion : 0.000000000 seconds
+Update interval : 0.0 seconds
+Leap status     : Normal
+
+=== chronyc clients (rc=1) ===
+Hostname                      NTP   Drop Int IntL Last     Cmd   Drop Int  Last
+===============================================================================
+501 Not authorised
+
+=== AFTER ===
+{
+  "samples": 10,
+  "rtt_min_ms": 5.972,
+  "offset_ms": 3.429,
+  "conservative_err_ms": 6.415,
+  "valid": true
+}
+
+=== chronyc tracking (rc=0) ===
+Reference ID    : 7F7F0101 ()
+Stratum         : 10
+Ref time (UTC)  : Fri Dec 25 12:24:23 2026
+System time     : 0.000000000 seconds fast of NTP time
+Last offset     : +0.000000000 seconds
+RMS offset      : 0.000000000 seconds
+Frequency       : 0.000 ppm slow
+Residual freq   : +0.000 ppm
+Skew            : 0.000 ppm
+Root delay      : 0.000000000 seconds
+Root dispersion : 0.000000000 seconds
+Update interval : 0.0 seconds
+Leap status     : Normal
+
+=== chronyc clients (rc=1) ===
+Hostname                      NTP   Drop Int IntL Last     Cmd   Drop Int  Last
+===============================================================================
+501 Not authorised

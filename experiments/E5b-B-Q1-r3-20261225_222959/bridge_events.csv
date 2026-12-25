@@ -1,0 +1,4 @@
+t_ms,event,detail
+1798212735743,MQTT_DISCONNECT,rc=Keep alive timeout q_len=0
+1798212735744,MQTT_DISCONNECT,rc=Keep alive timeout q_len=0
+1798212736759,MQTT_CONNECT,rc=Success session_present=True q_len=0 reset_inflight=0

@@ -1,0 +1,6 @@
+t_ms,event,detail
+1798210242940,INFLIGHT_RETRY,reset_stale=1 q_len=31
+1798210268968,MQTT_DISCONNECT,rc=Keep alive timeout q_len=57
+1798210268968,MQTT_DISCONNECT,rc=Keep alive timeout q_len=57
+1798210290120,MQTT_CONNECT,rc=Success session_present=True q_len=78 reset_inflight=0
+1798210290125,INFLIGHT_RETRY,reset_stale=1 q_len=78

@@ -1,0 +1,16 @@
+# APPLY
+$ sudo modprobe ifb numifbs=2  # rc=0
+$ sudo ip link set dev ifb0 up  # rc=0
+$ sudo tc qdisc replace dev wlan0 root netem delay 50ms  # rc=0
+$ sudo tc qdisc del dev wlan0 ingress || true  # rc=0 stderr=Error: Invalid handle.
+$ sudo tc qdisc add dev wlan0 handle ffff: ingress  # rc=0
+$ sudo tc filter add dev wlan0 parent ffff: matchall action mirred egress redirect dev ifb0  # rc=0
+$ sudo tc qdisc replace dev ifb0 root netem delay 50ms  # rc=0
+# CLEANUP
+$ sudo tc qdisc del dev wlan0 root || true  # rc=0
+$ sudo tc qdisc del dev wlan0 ingress || true  # rc=0
+$ sudo tc qdisc del dev ifb0 root || true  # rc=0
+$ sudo tc qdisc del dev eth0 root || true  # rc=0 stderr=Error: Cannot delete qdisc with handle of zero.
+$ sudo tc qdisc del dev eth0 ingress || true  # rc=0 stderr=Error: Invalid handle.
+$ sudo tc qdisc del dev ifb1 root || true  # rc=0 stderr=Error: Cannot delete qdisc with handle of zero.
+$ sudo ip link set dev eth0 up || true  # rc=0

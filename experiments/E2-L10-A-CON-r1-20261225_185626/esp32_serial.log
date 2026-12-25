@@ -1,0 +1,472 @@
+[0;32mI (1347470) EE4266_NODE: CTRL_START run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=warmup count=200 interval_ms=1000 warmup_n=10[0m
+
+[0;32mI (1347480) EE4266_NODE: MQTT_STOPPING t_ms=1798199793329[0m
+
+[0;32mI (1348520) EE4266_NODE: CON_WARMUP seq=1 | t_done=1798199794375 (2.04)[0m
+
+[0;32mI (1349550) EE4266_NODE: CON_WARMUP seq=2 | t_done=1798199795406 (2.04)[0m
+
+[0;32mI (1350520) EE4266_NODE: CON_WARMUP seq=3 | t_done=1798199796375 (2.04)[0m
+
+[0;32mI (1351550) EE4266_NODE: CON_WARMUP seq=4 | t_done=1798199797405 (2.04)[0m
+
+[0;32mI (1355190) EE4266_NODE: CON_WARMUP seq=5 | t_done=1798199801046 (2.04)[0m
+
+[0;32mI (1355270) EE4266_NODE: CON_WARMUP seq=6 | t_done=1798199801116 (2.04)[0m
+
+[0;32mI (1355340) EE4266_NODE: CON_WARMUP seq=7 | t_done=1798199801186 (2.04)[0m
+
+[0;32mI (1355530) EE4266_NODE: CON_WARMUP seq=8 | t_done=1798199801376 (2.04)[0m
+
+[0;32mI (1356560) EE4266_NODE: CON_WARMUP seq=9 | t_done=1798199802411 (2.04)[0m
+
+[0;32mI (1357510) EE4266_NODE: PHASE_RUN_START run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON t_ms=1798199803356[0m
+
+[0;32mI (1357530) EE4266_NODE: CON_WARMUP seq=10 | t_done=1798199803376 (2.04)[0m
+
+[0;32mI (1358550) EE4266_NODE: CON seq=1 | mid=62842 | t_gen=1798199804356 | t_start=1798199804387 | t_done=1798199804396 (2.04) | ack_only=0 | ok=1 fail=0[0m
+
+[0;32mI (1359520) EE4266_NODE: CON seq=2 | mid=62844 | t_gen=1798199805356 | t_start=1798199805357 | t_done=1798199805366 (2.04) | ack_only=0 | ok=2 fail=0[0m
+
+[0;32mI (1360530) EE4266_NODE: CON seq=3 | mid=62846 | t_gen=1798199806356 | t_start=1798199806377 | t_done=1798199806385 (2.04) | ack_only=0 | ok=3 fail=0[0m
+
+[0;32mI (1361540) EE4266_NODE: CON seq=4 | mid=62848 | t_gen=1798199807356 | t_start=1798199807377 | t_done=1798199807387 (2.04) | ack_only=0 | ok=4 fail=0[0m
+
+[0;32mI (1362570) EE4266_NODE: CON seq=5 | mid=62850 | t_gen=1798199808356 | t_start=1798199808407 | t_done=1798199808419 (2.04) | ack_only=0 | ok=5 fail=0[0m
+
+[0;32mI (1370680) EE4266_NODE: CON seq=6 | mid=62852 | t_gen=1798199809356 | t_start=1798199809377 | t_done=1798199816535 (2.04) | ack_only=0 | ok=6 fail=0[0m
+
+[0;32mI (1372960) EE4266_NODE: CON seq=7 | mid=62854 | t_gen=1798199810356 | t_start=1798199816597 | t_done=1798199818807 (2.04) | ack_only=0 | ok=7 fail=0[0m
+
+[0;32mI (1375070) EE4266_NODE: CON seq=8 | mid=62856 | t_gen=1798199811356 | t_start=1798199818867 | t_done=1798199820919 (2.04) | ack_only=0 | ok=8 fail=0[0m
+
+[0;32mI (1375130) EE4266_NODE: CON seq=9 | mid=62858 | t_gen=1798199812356 | t_start=1798199820977 | t_done=1798199820986 (2.04) | ack_only=0 | ok=9 fail=0[0m
+
+[0;32mI (1375210) EE4266_NODE: CON seq=10 | mid=62860 | t_gen=1798199813356 | t_start=1798199821047 | t_done=1798199821057 (2.04) | ack_only=0 | ok=10 fail=0[0m
+
+[0;32mI (1377690) EE4266_NODE: CON seq=11 | mid=62862 | t_gen=1798199814356 | t_start=1798199821117 | t_done=1798199823544 (2.04) | ack_only=0 | ok=11 fail=0[0m
+
+[0;32mI (1380750) EE4266_NODE: CON seq=12 | mid=62864 | t_gen=1798199815356 | t_start=1798199823607 | t_done=1798199826604 (2.04) | ack_only=0 | ok=12 fail=0[0m
+
+[0;32mI (1380830) EE4266_NODE: CON seq=13 | mid=62866 | t_gen=1798199816356 | t_start=1798199826667 | t_done=1798199826676 (2.04) | ack_only=0 | ok=13 fail=0[0m
+
+[0;32mI (1380900) EE4266_NODE: CON seq=14 | mid=62868 | t_gen=1798199817356 | t_start=1798199826737 | t_done=1798199826749 (2.04) | ack_only=0 | ok=14 fail=0[0m
+
+[0;32mI (1380960) EE4266_NODE: CON seq=15 | mid=62870 | t_gen=1798199818356 | t_start=1798199826807 | t_done=1798199826816 (2.04) | ack_only=0 | ok=15 fail=0[0m
+
+[0;32mI (1381030) EE4266_NODE: CON seq=16 | mid=62872 | t_gen=1798199819356 | t_start=1798199826877 | t_done=1798199826886 (2.04) | ack_only=0 | ok=16 fail=0[0m
+
+[0;32mI (1381110) EE4266_NODE: CON seq=17 | mid=62874 | t_gen=1798199820356 | t_start=1798199826947 | t_done=1798199826959 (2.04) | ack_only=0 | ok=17 fail=0[0m
+
+[0;32mI (1383500) EE4266_NODE: CON seq=18 | mid=62876 | t_gen=1798199821356 | t_start=1798199827017 | t_done=1798199829353 (2.04) | ack_only=0 | ok=18 fail=0[0m
+
+[0;32mI (1383580) EE4266_NODE: CON seq=19 | mid=62878 | t_gen=1798199822356 | t_start=1798199829417 | t_done=1798199829426 (2.04) | ack_only=0 | ok=19 fail=0[0m
+
+[0;32mI (1383640) EE4266_NODE: CON seq=20 | mid=62880 | t_gen=1798199823356 | t_start=1798199829487 | t_done=1798199829496 (2.04) | ack_only=0 | ok=20 fail=0[0m
+
+[0;32mI (1383710) EE4266_NODE: CON seq=21 | mid=62882 | t_gen=1798199824356 | t_start=1798199829557 | t_done=1798199829566 (2.04) | ack_only=0 | ok=21 fail=0[0m
+
+[0;32mI (1383790) EE4266_NODE: CON seq=22 | mid=62884 | t_gen=1798199825356 | t_start=1798199829627 | t_done=1798199829638 (2.04) | ack_only=0 | ok=22 fail=0[0m
+
+[0;32mI (1386610) EE4266_NODE: CON seq=23 | mid=62886 | t_gen=1798199826356 | t_start=1798199829697 | t_done=1798199832463 (2.04) | ack_only=0 | ok=23 fail=0[0m
+
+[0;32mI (1386690) EE4266_NODE: CON seq=24 | mid=62888 | t_gen=1798199827356 | t_start=1798199832527 | t_done=1798199832536 (2.04) | ack_only=0 | ok=24 fail=0[0m
+
+[0;32mI (1386760) EE4266_NODE: CON seq=25 | mid=62890 | t_gen=1798199828356 | t_start=1798199832597 | t_done=1798199832606 (2.04) | ack_only=0 | ok=25 fail=0[0m
+
+[0;32mI (1386820) EE4266_NODE: CON seq=26 | mid=62892 | t_gen=1798199829356 | t_start=1798199832667 | t_done=1798199832676 (2.04) | ack_only=0 | ok=26 fail=0[0m
+
+[0;32mI (1386890) EE4266_NODE: CON seq=27 | mid=62894 | t_gen=1798199830356 | t_start=1798199832737 | t_done=1798199832746 (2.04) | ack_only=0 | ok=27 fail=0[0m
+
+[0;32mI (1386960) EE4266_NODE: CON seq=28 | mid=62896 | t_gen=1798199831356 | t_start=1798199832807 | t_done=1798199832816 (2.04) | ack_only=0 | ok=28 fail=0[0m
+
+[0;32mI (1387040) EE4266_NODE: CON seq=29 | mid=62898 | t_gen=1798199832356 | t_start=1798199832877 | t_done=1798199832888 (2.04) | ack_only=0 | ok=29 fail=0[0m
+
+[0;32mI (1387530) EE4266_NODE: CON seq=30 | mid=62900 | t_gen=1798199833356 | t_start=1798199833367 | t_done=1798199833376 (2.04) | ack_only=0 | ok=30 fail=0[0m
+
+[0;32mI (1388560) EE4266_NODE: CON seq=31 | mid=62902 | t_gen=1798199834356 | t_start=1798199834397 | t_done=1798199834406 (2.04) | ack_only=0 | ok=31 fail=0[0m
+
+[0;32mI (1389530) EE4266_NODE: CON seq=32 | mid=62904 | t_gen=1798199835356 | t_start=1798199835367 | t_done=1798199835376 (2.04) | ack_only=0 | ok=32 fail=0[0m
+
+[0;32mI (1411370) EE4266_NODE: CON seq=33 | mid=62906 | t_gen=1798199836356 | t_start=1798199836397 | t_done=1798199857223 (2.04) | ack_only=0 | ok=33 fail=0[0m
+
+[0;32mI (1411440) EE4266_NODE: CON seq=34 | mid=62908 | t_gen=1798199837356 | t_start=1798199857287 | t_done=1798199857295 (2.04) | ack_only=0 | ok=34 fail=0[0m
+
+[0;32mI (1411520) EE4266_NODE: CON seq=35 | mid=62910 | t_gen=1798199838356 | t_start=1798199857357 | t_done=1798199857367 (2.04) | ack_only=0 | ok=35 fail=0[0m
+
+[0;32mI (1411580) EE4266_NODE: CON seq=36 | mid=62912 | t_gen=1798199839356 | t_start=1798199857427 | t_done=1798199857435 (2.04) | ack_only=0 | ok=36 fail=0[0m
+
+[0;32mI (1414290) EE4266_NODE: CON seq=37 | mid=62914 | t_gen=1798199840356 | t_start=1798199857497 | t_done=1798199860146 (2.04) | ack_only=0 | ok=37 fail=0[0m
+
+[0;32mI (1414360) EE4266_NODE: CON seq=38 | mid=62916 | t_gen=1798199841356 | t_start=1798199860207 | t_done=1798199860215 (2.04) | ack_only=0 | ok=38 fail=0[0m
+
+[0;32mI (1414430) EE4266_NODE: CON seq=39 | mid=62918 | t_gen=1798199842356 | t_start=1798199860277 | t_done=1798199860286 (2.04) | ack_only=0 | ok=39 fail=0[0m
+
+[0;32mI (1417300) EE4266_NODE: CON seq=40 | mid=62920 | t_gen=1798199843356 | t_start=1798199860347 | t_done=1798199863153 (2.04) | ack_only=0 | ok=40 fail=0[0m
+
+[0;32mI (1417380) EE4266_NODE: CON seq=41 | mid=62922 | t_gen=1798199844356 | t_start=1798199863217 | t_done=1798199863226 (2.04) | ack_only=0 | ok=41 fail=0[0m
+
+[0;32mI (1417440) EE4266_NODE: CON seq=42 | mid=62924 | t_gen=1798199845356 | t_start=1798199863287 | t_done=1798199863295 (2.04) | ack_only=0 | ok=42 fail=0[0m
+
+[0;32mI (1417520) EE4266_NODE: CON seq=43 | mid=62926 | t_gen=1798199846356 | t_start=1798199863357 | t_done=1798199863366 (2.04) | ack_only=0 | ok=43 fail=0[0m
+
+[0;32mI (1423800) EE4266_NODE: CON seq=44 | mid=62928 | t_gen=1798199847356 | t_start=1798199863427 | t_done=1798199869656 (2.04) | ack_only=0 | ok=44 fail=0[0m
+
+[0;32mI (1423880) EE4266_NODE: CON seq=45 | mid=62930 | t_gen=1798199848356 | t_start=1798199869717 | t_done=1798199869726 (2.04) | ack_only=0 | ok=45 fail=0[0m
+
+[0;32mI (1423940) EE4266_NODE: CON seq=46 | mid=62932 | t_gen=1798199849356 | t_start=1798199869787 | t_done=1798199869795 (2.04) | ack_only=0 | ok=46 fail=0[0m
+
+[0;32mI (1430410) EE4266_NODE: CON seq=47 | mid=62934 | t_gen=1798199850356 | t_start=1798199869857 | t_done=1798199876265 (2.04) | ack_only=0 | ok=47 fail=0[0m
+
+[0;32mI (1430480) EE4266_NODE: CON seq=48 | mid=62936 | t_gen=1798199851356 | t_start=1798199876327 | t_done=1798199876336 (2.04) | ack_only=0 | ok=48 fail=0[0m
+
+[0;32mI (1430560) EE4266_NODE: CON seq=49 | mid=62938 | t_gen=1798199852356 | t_start=1798199876397 | t_done=1798199876406 (2.04) | ack_only=0 | ok=49 fail=0[0m
+
+[0;32mI (1437770) EE4266_NODE: CON seq=50 | mid=62940 | t_gen=1798199853356 | t_start=1798199876467 | t_done=1798199883623 (2.04) | ack_only=0 | ok=50 fail=0[0m
+
+[0;32mI (1437840) EE4266_NODE: CON seq=51 | mid=62942 | t_gen=1798199854356 | t_start=1798199883687 | t_done=1798199883696 (2.04) | ack_only=0 | ok=51 fail=0[0m
+
+[0;32mI (1437910) EE4266_NODE: CON seq=52 | mid=62944 | t_gen=1798199855356 | t_start=1798199883757 | t_done=1798199883766 (2.04) | ack_only=0 | ok=52 fail=0[0m
+
+[0;32mI (1437990) EE4266_NODE: CON seq=53 | mid=62946 | t_gen=1798199856356 | t_start=1798199883827 | t_done=1798199883838 (2.04) | ack_only=0 | ok=53 fail=0[0m
+
+[0;32mI (1438060) EE4266_NODE: CON seq=54 | mid=62948 | t_gen=1798199857356 | t_start=1798199883897 | t_done=1798199883909 (2.04) | ack_only=0 | ok=54 fail=0[0m
+
+[0;32mI (1438120) EE4266_NODE: CON seq=55 | mid=62950 | t_gen=1798199858356 | t_start=1798199883967 | t_done=1798199883975 (2.04) | ack_only=0 | ok=55 fail=0[0m
+
+[0;32mI (1438190) EE4266_NODE: CON seq=56 | mid=62952 | t_gen=1798199859356 | t_start=1798199884037 | t_done=1798199884046 (2.04) | ack_only=0 | ok=56 fail=0[0m
+
+[0;32mI (1438280) EE4266_NODE: CON seq=57 | mid=62954 | t_gen=1798199860356 | t_start=1798199884107 | t_done=1798199884127 (2.04) | ack_only=0 | ok=57 fail=0[0m
+
+[0;32mI (1438350) EE4266_NODE: CON seq=58 | mid=62956 | t_gen=1798199861356 | t_start=1798199884187 | t_done=1798199884197 (2.04) | ack_only=0 | ok=58 fail=0[0m
+
+[0;32mI (1438410) EE4266_NODE: CON seq=59 | mid=62958 | t_gen=1798199862356 | t_start=1798199884257 | t_done=1798199884266 (2.04) | ack_only=0 | ok=59 fail=0[0m
+
+[0;32mI (1438480) EE4266_NODE: CON seq=60 | mid=62960 | t_gen=1798199863356 | t_start=1798199884327 | t_done=1798199884336 (2.04) | ack_only=0 | ok=60 fail=0[0m
+
+[0;32mI (1441100) EE4266_NODE: CON seq=61 | mid=62962 | t_gen=1798199864356 | t_start=1798199884397 | t_done=1798199886953 (2.04) | ack_only=0 | ok=61 fail=0[0m
+
+[0;32mI (1441180) EE4266_NODE: CON seq=62 | mid=62964 | t_gen=1798199865356 | t_start=1798199887017 | t_done=1798199887026 (2.04) | ack_only=0 | ok=62 fail=0[0m
+
+[0;32mI (1441240) EE4266_NODE: CON seq=63 | mid=62966 | t_gen=1798199866356 | t_start=1798199887087 | t_done=1798199887096 (2.04) | ack_only=0 | ok=63 fail=0[0m
+
+[0;32mI (1441320) EE4266_NODE: CON seq=64 | mid=62968 | t_gen=1798199867356 | t_start=1798199887157 | t_done=1798199887167 (2.04) | ack_only=0 | ok=64 fail=0[0m
+
+[0;32mI (1441390) EE4266_NODE: CON seq=65 | mid=62970 | t_gen=1798199868356 | t_start=1798199887227 | t_done=1798199887241 (2.04) | ack_only=0 | ok=65 fail=0[0m
+
+[0;32mI (1441450) EE4266_NODE: CON seq=66 | mid=62972 | t_gen=1798199869356 | t_start=1798199887297 | t_done=1798199887306 (2.04) | ack_only=0 | ok=66 fail=0[0m
+
+[0;32mI (1443970) EE4266_NODE: CON seq=67 | mid=62974 | t_gen=1798199870356 | t_start=1798199887367 | t_done=1798199889826 (2.04) | ack_only=0 | ok=67 fail=0[0m
+
+[0;32mI (1444040) EE4266_NODE: CON seq=68 | mid=62976 | t_gen=1798199871356 | t_start=1798199889887 | t_done=1798199889896 (2.04) | ack_only=0 | ok=68 fail=0[0m
+
+[0;32mI (1444110) EE4266_NODE: CON seq=69 | mid=62978 | t_gen=1798199872356 | t_start=1798199889957 | t_done=1798199889966 (2.04) | ack_only=0 | ok=69 fail=0[0m
+
+[0;32mI (1444190) EE4266_NODE: CON seq=70 | mid=62980 | t_gen=1798199873356 | t_start=1798199890027 | t_done=1798199890040 (2.04) | ack_only=0 | ok=70 fail=0[0m
+
+[0;32mI (1444260) EE4266_NODE: CON seq=71 | mid=62982 | t_gen=1798199874356 | t_start=1798199890097 | t_done=1798199890112 (2.04) | ack_only=0 | ok=71 fail=0[0m
+
+[0;32mI (1452790) EE4266_NODE: CON seq=72 | mid=62984 | t_gen=1798199875356 | t_start=1798199890177 | t_done=1798199898645 (2.04) | ack_only=0 | ok=72 fail=0[0m
+
+[0;32mI (1452860) EE4266_NODE: CON seq=73 | mid=62986 | t_gen=1798199876356 | t_start=1798199898707 | t_done=1798199898716 (2.04) | ack_only=0 | ok=73 fail=0[0m
+
+[0;32mI (1452930) EE4266_NODE: CON seq=74 | mid=62988 | t_gen=1798199877356 | t_start=1798199898777 | t_done=1798199898786 (2.04) | ack_only=0 | ok=74 fail=0[0m
+
+[0;32mI (1453000) EE4266_NODE: CON seq=75 | mid=62990 | t_gen=1798199878356 | t_start=1798199898847 | t_done=1798199898856 (2.04) | ack_only=0 | ok=75 fail=0[0m
+
+[0;32mI (1453070) EE4266_NODE: CON seq=76 | mid=62992 | t_gen=1798199879356 | t_start=1798199898917 | t_done=1798199898926 (2.04) | ack_only=0 | ok=76 fail=0[0m
+
+[0;32mI (1453140) EE4266_NODE: CON seq=77 | mid=62994 | t_gen=1798199880356 | t_start=1798199898987 | t_done=1798199898996 (2.04) | ack_only=0 | ok=77 fail=0[0m
+
+[0;32mI (1453220) EE4266_NODE: CON seq=78 | mid=62996 | t_gen=1798199881356 | t_start=1798199899057 | t_done=1798199899067 (2.04) | ack_only=0 | ok=78 fail=0[0m
+
+[0;32mI (1453280) EE4266_NODE: CON seq=79 | mid=62998 | t_gen=1798199882356 | t_start=1798199899127 | t_done=1798199899136 (2.04) | ack_only=0 | ok=79 fail=0[0m
+
+[0;32mI (1453350) EE4266_NODE: CON seq=80 | mid=63000 | t_gen=1798199883356 | t_start=1798199899197 | t_done=1798199899206 (2.04) | ack_only=0 | ok=80 fail=0[0m
+
+[0;32mI (1456280) EE4266_NODE: CON seq=81 | mid=63002 | t_gen=1798199884356 | t_start=1798199899267 | t_done=1798199902135 (2.04) | ack_only=0 | ok=81 fail=0[0m
+
+[0;32mI (1456360) EE4266_NODE: CON seq=82 | mid=63004 | t_gen=1798199885356 | t_start=1798199902197 | t_done=1798199902206 (2.04) | ack_only=0 | ok=82 fail=0[0m
+
+[0;32mI (1459060) EE4266_NODE: CON seq=83 | mid=63006 | t_gen=1798199886356 | t_start=1798199902267 | t_done=1798199904915 (2.04) | ack_only=0 | ok=83 fail=0[0m
+
+[0;32mI (1459140) EE4266_NODE: CON seq=84 | mid=63008 | t_gen=1798199887356 | t_start=1798199904977 | t_done=1798199904986 (2.04) | ack_only=0 | ok=84 fail=0[0m
+
+[0;32mI (1459210) EE4266_NODE: CON seq=85 | mid=63010 | t_gen=1798199888356 | t_start=1798199905047 | t_done=1798199905057 (2.04) | ack_only=0 | ok=85 fail=0[0m
+
+[0;32mI (1459270) EE4266_NODE: CON seq=86 | mid=63012 | t_gen=1798199889356 | t_start=1798199905117 | t_done=1798199905126 (2.04) | ack_only=0 | ok=86 fail=0[0m
+
+[0;32mI (1467800) EE4266_NODE: CON seq=87 | mid=63014 | t_gen=1798199890356 | t_start=1798199905187 | t_done=1798199913653 (2.04) | ack_only=0 | ok=87 fail=0[0m
+
+[0;32mI (1467880) EE4266_NODE: CON seq=88 | mid=63016 | t_gen=1798199891356 | t_start=1798199913717 | t_done=1798199913726 (2.04) | ack_only=0 | ok=88 fail=0[0m
+
+[0;32mI (1467950) EE4266_NODE: CON seq=89 | mid=63018 | t_gen=1798199892356 | t_start=1798199913787 | t_done=1798199913797 (2.04) | ack_only=0 | ok=89 fail=0[0m
+
+[0;32mI (1468010) EE4266_NODE: CON seq=90 | mid=63020 | t_gen=1798199893356 | t_start=1798199913857 | t_done=1798199913866 (2.04) | ack_only=0 | ok=90 fail=0[0m
+
+[0;32mI (1468080) EE4266_NODE: CON seq=91 | mid=63022 | t_gen=1798199894356 | t_start=1798199913927 | t_done=1798199913936 (2.04) | ack_only=0 | ok=91 fail=0[0m
+
+[0;32mI (1468160) EE4266_NODE: CON seq=92 | mid=63024 | t_gen=1798199895356 | t_start=1798199913997 | t_done=1798199914007 (2.04) | ack_only=0 | ok=92 fail=0[0m
+
+[0;32mI (1475190) EE4266_NODE: CON seq=93 | mid=63026 | t_gen=1798199896356 | t_start=1798199914067 | t_done=1798199921043 (2.04) | ack_only=0 | ok=93 fail=0[0m
+
+[0;32mI (1475270) EE4266_NODE: CON seq=94 | mid=63028 | t_gen=1798199897356 | t_start=1798199921107 | t_done=1798199921116 (2.04) | ack_only=0 | ok=94 fail=0[0m
+
+[0;32mI (1475340) EE4266_NODE: CON seq=95 | mid=63030 | t_gen=1798199898356 | t_start=1798199921177 | t_done=1798199921186 (2.04) | ack_only=0 | ok=95 fail=0[0m
+
+[0;32mI (1475400) EE4266_NODE: CON seq=96 | mid=63032 | t_gen=1798199899356 | t_start=1798199921247 | t_done=1798199921256 (2.04) | ack_only=0 | ok=96 fail=0[0m
+
+[0;32mI (1475470) EE4266_NODE: CON seq=97 | mid=63034 | t_gen=1798199900356 | t_start=1798199921317 | t_done=1798199921326 (2.04) | ack_only=0 | ok=97 fail=0[0m
+
+[0;32mI (1475560) EE4266_NODE: CON seq=98 | mid=63036 | t_gen=1798199901356 | t_start=1798199921387 | t_done=1798199921412 (2.04) | ack_only=0 | ok=98 fail=0[0m
+
+[0;32mI (1475630) EE4266_NODE: CON seq=99 | mid=63038 | t_gen=1798199902356 | t_start=1798199921477 | t_done=1798199921486 (2.04) | ack_only=0 | ok=99 fail=0[0m
+
+[0;32mI (1475700) EE4266_NODE: CON seq=100 | mid=63040 | t_gen=1798199903356 | t_start=1798199921547 | t_done=1798199921556 (2.04) | ack_only=0 | ok=100 fail=0[0m
+
+[0;32mI (1475780) EE4266_NODE: CON seq=101 | mid=63042 | t_gen=1798199904356 | t_start=1798199921617 | t_done=1798199921633 (2.04) | ack_only=0 | ok=101 fail=0[0m
+
+[0;32mI (1475850) EE4266_NODE: CON seq=102 | mid=63044 | t_gen=1798199905356 | t_start=1798199921697 | t_done=1798199921706 (2.04) | ack_only=0 | ok=102 fail=0[0m
+
+[0;32mI (1475930) EE4266_NODE: CON seq=103 | mid=63046 | t_gen=1798199906356 | t_start=1798199921767 | t_done=1798199921779 (2.04) | ack_only=0 | ok=103 fail=0[0m
+
+[0;32mI (1476000) EE4266_NODE: CON seq=104 | mid=63048 | t_gen=1798199907356 | t_start=1798199921837 | t_done=1798199921846 (2.04) | ack_only=0 | ok=104 fail=0[0m
+
+[0;32mI (1476060) EE4266_NODE: CON seq=105 | mid=63050 | t_gen=1798199908356 | t_start=1798199921907 | t_done=1798199921916 (2.04) | ack_only=0 | ok=105 fail=0[0m
+
+[0;32mI (1476140) EE4266_NODE: CON seq=106 | mid=63052 | t_gen=1798199909356 | t_start=1798199921977 | t_done=1798199921990 (2.04) | ack_only=0 | ok=106 fail=0[0m
+
+[0;32mI (1476200) EE4266_NODE: CON seq=107 | mid=63054 | t_gen=1798199910356 | t_start=1798199922047 | t_done=1798199922056 (2.04) | ack_only=0 | ok=107 fail=0[0m
+
+[0;32mI (1476270) EE4266_NODE: CON seq=108 | mid=63056 | t_gen=1798199911356 | t_start=1798199922117 | t_done=1798199922126 (2.04) | ack_only=0 | ok=108 fail=0[0m
+
+[0;32mI (1476340) EE4266_NODE: CON seq=109 | mid=63058 | t_gen=1798199912356 | t_start=1798199922187 | t_done=1798199922196 (2.04) | ack_only=0 | ok=109 fail=0[0m
+
+[0;32mI (1484310) EE4266_NODE: CON seq=110 | mid=63060 | t_gen=1798199913356 | t_start=1798199922257 | t_done=1798199930165 (2.04) | ack_only=0 | ok=110 fail=0[0m
+
+[0;32mI (1484390) EE4266_NODE: CON seq=111 | mid=63062 | t_gen=1798199914356 | t_start=1798199930227 | t_done=1798199930236 (2.04) | ack_only=0 | ok=111 fail=0[0m
+
+[0;32mI (1484450) EE4266_NODE: CON seq=112 | mid=63064 | t_gen=1798199915356 | t_start=1798199930297 | t_done=1798199930306 (2.04) | ack_only=0 | ok=112 fail=0[0m
+
+[0;32mI (1484520) EE4266_NODE: CON seq=113 | mid=63066 | t_gen=1798199916356 | t_start=1798199930367 | t_done=1798199930376 (2.04) | ack_only=0 | ok=113 fail=0[0m
+
+[0;32mI (1484610) EE4266_NODE: CON seq=114 | mid=63068 | t_gen=1798199917356 | t_start=1798199930437 | t_done=1798199930463 (2.04) | ack_only=0 | ok=114 fail=0[0m
+
+[0;32mI (1487380) EE4266_NODE: CON seq=115 | mid=63070 | t_gen=1798199918356 | t_start=1798199930527 | t_done=1798199933233 (2.04) | ack_only=0 | ok=115 fail=0[0m
+
+[0;32mI (1487460) EE4266_NODE: CON seq=116 | mid=63072 | t_gen=1798199919356 | t_start=1798199933297 | t_done=1798199933309 (2.04) | ack_only=0 | ok=116 fail=0[0m
+
+[0;32mI (1487540) EE4266_NODE: CON seq=117 | mid=63074 | t_gen=1798199920356 | t_start=1798199933367 | t_done=1798199933392 (2.04) | ack_only=0 | ok=117 fail=0[0m
+
+[0;32mI (1487610) EE4266_NODE: CON seq=118 | mid=63076 | t_gen=1798199921356 | t_start=1798199933457 | t_done=1798199933466 (2.04) | ack_only=0 | ok=118 fail=0[0m
+
+[0;32mI (1487680) EE4266_NODE: CON seq=119 | mid=63078 | t_gen=1798199922356 | t_start=1798199933527 | t_done=1798199933536 (2.04) | ack_only=0 | ok=119 fail=0[0m
+
+[0;32mI (1487750) EE4266_NODE: CON seq=120 | mid=63080 | t_gen=1798199923356 | t_start=1798199933597 | t_done=1798199933606 (2.04) | ack_only=0 | ok=120 fail=0[0m
+
+[0;32mI (1487830) EE4266_NODE: CON seq=121 | mid=63082 | t_gen=1798199924356 | t_start=1798199933667 | t_done=1798199933676 (2.04) | ack_only=0 | ok=121 fail=0[0m
+
+[0;32mI (1487890) EE4266_NODE: CON seq=122 | mid=63084 | t_gen=1798199925356 | t_start=1798199933737 | t_done=1798199933746 (2.04) | ack_only=0 | ok=122 fail=0[0m
+
+[0;32mI (1487960) EE4266_NODE: CON seq=123 | mid=63086 | t_gen=1798199926356 | t_start=1798199933807 | t_done=1798199933816 (2.04) | ack_only=0 | ok=123 fail=0[0m
+
+[0;32mI (1490860) EE4266_NODE: CON seq=124 | mid=63088 | t_gen=1798199927356 | t_start=1798199933877 | t_done=1798199936706 (2.04) | ack_only=0 | ok=124 fail=0[0m
+
+[0;32mI (1490930) EE4266_NODE: CON seq=125 | mid=63090 | t_gen=1798199928356 | t_start=1798199936767 | t_done=1798199936784 (2.04) | ack_only=0 | ok=125 fail=0[0m
+
+[0;32mI (1491010) EE4266_NODE: CON seq=126 | mid=63092 | t_gen=1798199929356 | t_start=1798199936847 | t_done=1798199936858 (2.04) | ack_only=0 | ok=126 fail=0[0m
+
+[0;32mI (1493960) EE4266_NODE: CON seq=127 | mid=63094 | t_gen=1798199930356 | t_start=1798199936917 | t_done=1798199939807 (2.04) | ack_only=0 | ok=127 fail=0[0m
+
+[0;32mI (1494030) EE4266_NODE: CON seq=128 | mid=63096 | t_gen=1798199931356 | t_start=1798199939867 | t_done=1798199939876 (2.04) | ack_only=0 | ok=128 fail=0[0m
+
+[0;32mI (1494090) EE4266_NODE: CON seq=129 | mid=63098 | t_gen=1798199932356 | t_start=1798199939937 | t_done=1798199939946 (2.04) | ack_only=0 | ok=129 fail=0[0m
+
+[0;32mI (1494170) EE4266_NODE: CON seq=130 | mid=63100 | t_gen=1798199933356 | t_start=1798199940007 | t_done=1798199940017 (2.04) | ack_only=0 | ok=130 fail=0[0m
+
+[0;32mI (1494240) EE4266_NODE: CON seq=131 | mid=63102 | t_gen=1798199934356 | t_start=1798199940077 | t_done=1798199940089 (2.04) | ack_only=0 | ok=131 fail=0[0m
+
+[0;32mI (1494310) EE4266_NODE: CON seq=132 | mid=63104 | t_gen=1798199935356 | t_start=1798199940147 | t_done=1798199940156 (2.04) | ack_only=0 | ok=132 fail=0[0m
+
+[0;32mI (1502000) EE4266_NODE: CON seq=133 | mid=63106 | t_gen=1798199936356 | t_start=1798199940217 | t_done=1798199947854 (2.04) | ack_only=0 | ok=133 fail=0[0m
+
+[0;32mI (1504780) EE4266_NODE: CON seq=134 | mid=63108 | t_gen=1798199937356 | t_start=1798199947917 | t_done=1798199950635 (2.04) | ack_only=0 | ok=134 fail=0[0m
+
+[0;32mI (1504860) EE4266_NODE: CON seq=135 | mid=63110 | t_gen=1798199938356 | t_start=1798199950697 | t_done=1798199950706 (2.04) | ack_only=0 | ok=135 fail=0[0m
+
+[0;32mI (1504920) EE4266_NODE: CON seq=136 | mid=63112 | t_gen=1798199939356 | t_start=1798199950767 | t_done=1798199950776 (2.04) | ack_only=0 | ok=136 fail=0[0m
+
+[0;32mI (1505020) EE4266_NODE: CON seq=137 | mid=63114 | t_gen=1798199940356 | t_start=1798199950837 | t_done=1798199950870 (2.04) | ack_only=0 | ok=137 fail=0[0m
+
+[0;32mI (1505090) EE4266_NODE: CON seq=138 | mid=63116 | t_gen=1798199941356 | t_start=1798199950927 | t_done=1798199950940 (2.04) | ack_only=0 | ok=138 fail=0[0m
+
+[0;32mI (1505150) EE4266_NODE: CON seq=139 | mid=63118 | t_gen=1798199942356 | t_start=1798199950997 | t_done=1798199951006 (2.04) | ack_only=0 | ok=139 fail=0[0m
+
+[0;32mI (1507300) EE4266_NODE: CON seq=140 | mid=63120 | t_gen=1798199943356 | t_start=1798199951067 | t_done=1798199953156 (2.04) | ack_only=0 | ok=140 fail=0[0m
+
+[0;32mI (1507380) EE4266_NODE: CON seq=141 | mid=63122 | t_gen=1798199944356 | t_start=1798199953217 | t_done=1798199953227 (2.04) | ack_only=0 | ok=141 fail=0[0m
+
+[0;32mI (1507440) EE4266_NODE: CON seq=142 | mid=63124 | t_gen=1798199945356 | t_start=1798199953287 | t_done=1798199953296 (2.04) | ack_only=0 | ok=142 fail=0[0m
+
+[0;32mI (1507510) EE4266_NODE: CON seq=143 | mid=63126 | t_gen=1798199946356 | t_start=1798199953357 | t_done=1798199953366 (2.04) | ack_only=0 | ok=143 fail=0[0m
+
+[0;32mI (1507580) EE4266_NODE: CON seq=144 | mid=63128 | t_gen=1798199947356 | t_start=1798199953427 | t_done=1798199953436 (2.04) | ack_only=0 | ok=144 fail=0[0m
+
+[0;32mI (1510530) EE4266_NODE: CON seq=145 | mid=63130 | t_gen=1798199948356 | t_start=1798199953497 | t_done=1798199956385 (2.04) | ack_only=0 | ok=145 fail=0[0m
+
+[0;32mI (1510610) EE4266_NODE: CON seq=146 | mid=63132 | t_gen=1798199949356 | t_start=1798199956447 | t_done=1798199956456 (2.04) | ack_only=0 | ok=146 fail=0[0m
+
+[0;32mI (1510670) EE4266_NODE: CON seq=147 | mid=63134 | t_gen=1798199950356 | t_start=1798199956517 | t_done=1798199956526 (2.04) | ack_only=0 | ok=147 fail=0[0m
+
+[0;32mI (1519380) EE4266_NODE: CON seq=148 | mid=63136 | t_gen=1798199951356 | t_start=1798199956587 | t_done=1798199965236 (2.04) | ack_only=0 | ok=148 fail=0[0m
+
+[0;32mI (1519460) EE4266_NODE: CON seq=149 | mid=63138 | t_gen=1798199952356 | t_start=1798199965297 | t_done=1798199965306 (2.04) | ack_only=0 | ok=149 fail=0[0m
+
+[0;32mI (1519530) EE4266_NODE: CON seq=150 | mid=63140 | t_gen=1798199953356 | t_start=1798199965367 | t_done=1798199965376 (2.04) | ack_only=0 | ok=150 fail=0[0m
+
+[0;32mI (1521920) EE4266_NODE: CON seq=151 | mid=63142 | t_gen=1798199954356 | t_start=1798199965437 | t_done=1798199967776 (2.04) | ack_only=0 | ok=151 fail=0[0m
+
+[0;32mI (1524540) EE4266_NODE: CON seq=152 | mid=63144 | t_gen=1798199955356 | t_start=1798199967837 | t_done=1798199970393 (2.04) | ack_only=0 | ok=152 fail=0[0m
+
+[0;32mI (1524620) EE4266_NODE: CON seq=153 | mid=63146 | t_gen=1798199956356 | t_start=1798199970457 | t_done=1798199970466 (2.04) | ack_only=0 | ok=153 fail=0[0m
+
+[0;32mI (1524680) EE4266_NODE: CON seq=154 | mid=63148 | t_gen=1798199957356 | t_start=1798199970527 | t_done=1798199970536 (2.04) | ack_only=0 | ok=154 fail=0[0m
+
+[0;32mI (1524750) EE4266_NODE: CON seq=155 | mid=63150 | t_gen=1798199958356 | t_start=1798199970597 | t_done=1798199970606 (2.04) | ack_only=0 | ok=155 fail=0[0m
+
+[0;32mI (1524830) EE4266_NODE: CON seq=156 | mid=63152 | t_gen=1798199959356 | t_start=1798199970667 | t_done=1798199970676 (2.04) | ack_only=0 | ok=156 fail=0[0m
+
+[0;32mI (1524890) EE4266_NODE: CON seq=157 | mid=63154 | t_gen=1798199960356 | t_start=1798199970737 | t_done=1798199970746 (2.04) | ack_only=0 | ok=157 fail=0[0m
+
+[0;32mI (1527540) EE4266_NODE: CON seq=158 | mid=63156 | t_gen=1798199961356 | t_start=1798199970807 | t_done=1798199973395 (2.04) | ack_only=0 | ok=158 fail=0[0m
+
+[0;32mI (1527610) EE4266_NODE: CON seq=159 | mid=63158 | t_gen=1798199962356 | t_start=1798199973457 | t_done=1798199973465 (2.04) | ack_only=0 | ok=159 fail=0[0m
+
+[0;32mI (1534930) EE4266_NODE: CON seq=160 | mid=63160 | t_gen=1798199963356 | t_start=1798199973527 | t_done=1798199980783 (2.04) | ack_only=0 | ok=160 fail=0[0m
+
+[0;32mI (1535010) EE4266_NODE: CON seq=161 | mid=63162 | t_gen=1798199964356 | t_start=1798199980847 | t_done=1798199980856 (2.04) | ack_only=0 | ok=161 fail=0[0m
+
+[0;32mI (1535070) EE4266_NODE: CON seq=162 | mid=63164 | t_gen=1798199965356 | t_start=1798199980917 | t_done=1798199980925 (2.04) | ack_only=0 | ok=162 fail=0[0m
+
+[0;32mI (1535140) EE4266_NODE: CON seq=163 | mid=63166 | t_gen=1798199966356 | t_start=1798199980987 | t_done=1798199980996 (2.04) | ack_only=0 | ok=163 fail=0[0m
+
+[0;32mI (1535210) EE4266_NODE: CON seq=164 | mid=63168 | t_gen=1798199967356 | t_start=1798199981057 | t_done=1798199981065 (2.04) | ack_only=0 | ok=164 fail=0[0m
+
+[0;32mI (1535280) EE4266_NODE: CON seq=165 | mid=63170 | t_gen=1798199968356 | t_start=1798199981127 | t_done=1798199981136 (2.04) | ack_only=0 | ok=165 fail=0[0m
+
+[0;32mI (1535350) EE4266_NODE: CON seq=166 | mid=63172 | t_gen=1798199969356 | t_start=1798199981197 | t_done=1798199981205 (2.04) | ack_only=0 | ok=166 fail=0[0m
+
+[0;32mI (1535430) EE4266_NODE: CON seq=167 | mid=63174 | t_gen=1798199970356 | t_start=1798199981267 | t_done=1798199981276 (2.04) | ack_only=0 | ok=167 fail=0[0m
+
+[0;32mI (1541970) EE4266_NODE: CON seq=168 | mid=63176 | t_gen=1798199971356 | t_start=1798199981337 | t_done=1798199987824 (2.04) | ack_only=0 | ok=168 fail=0[0m
+
+[0;32mI (1542050) EE4266_NODE: CON seq=169 | mid=63178 | t_gen=1798199972356 | t_start=1798199987887 | t_done=1798199987896 (2.04) | ack_only=0 | ok=169 fail=0[0m
+
+[0;32mI (1542110) EE4266_NODE: CON seq=170 | mid=63180 | t_gen=1798199973356 | t_start=1798199987957 | t_done=1798199987965 (2.04) | ack_only=0 | ok=170 fail=0[0m
+
+[0;32mI (1542190) EE4266_NODE: CON seq=171 | mid=63182 | t_gen=1798199974356 | t_start=1798199988027 | t_done=1798199988039 (2.04) | ack_only=0 | ok=171 fail=0[0m
+
+[0;32mI (1542250) EE4266_NODE: CON seq=172 | mid=63184 | t_gen=1798199975356 | t_start=1798199988097 | t_done=1798199988105 (2.04) | ack_only=0 | ok=172 fail=0[0m
+
+[0;32mI (1542320) EE4266_NODE: CON seq=173 | mid=63186 | t_gen=1798199976356 | t_start=1798199988167 | t_done=1798199988176 (2.04) | ack_only=0 | ok=173 fail=0[0m
+
+[0;32mI (1542390) EE4266_NODE: CON seq=174 | mid=63188 | t_gen=1798199977356 | t_start=1798199988237 | t_done=1798199988245 (2.04) | ack_only=0 | ok=174 fail=0[0m
+
+[0;32mI (1542460) EE4266_NODE: CON seq=175 | mid=63190 | t_gen=1798199978356 | t_start=1798199988307 | t_done=1798199988316 (2.04) | ack_only=0 | ok=175 fail=0[0m
+
+[0;32mI (1542530) EE4266_NODE: CON seq=176 | mid=63192 | t_gen=1798199979356 | t_start=1798199988377 | t_done=1798199988385 (2.04) | ack_only=0 | ok=176 fail=0[0m
+
+[0;32mI (1545260) EE4266_NODE: CON seq=177 | mid=63194 | t_gen=1798199980356 | t_start=1798199988447 | t_done=1798199991106 (2.04) | ack_only=0 | ok=177 fail=0[0m
+
+[0;32mI (1547930) EE4266_NODE: CON seq=178 | mid=63196 | t_gen=1798199981356 | t_start=1798199991167 | t_done=1798199993785 (2.04) | ack_only=0 | ok=178 fail=0[0m
+
+[0;32mI (1548010) EE4266_NODE: CON seq=179 | mid=63198 | t_gen=1798199982356 | t_start=1798199993847 | t_done=1798199993856 (2.04) | ack_only=0 | ok=179 fail=0[0m
+
+[0;32mI (1550180) EE4266_NODE: CON seq=180 | mid=63200 | t_gen=1798199983356 | t_start=1798199993917 | t_done=1798199996027 (2.04) | ack_only=0 | ok=180 fail=0[0m
+
+[0;32mI (1550250) EE4266_NODE: CON seq=181 | mid=63202 | t_gen=1798199984356 | t_start=1798199996087 | t_done=1798199996096 (2.04) | ack_only=0 | ok=181 fail=0[0m
+
+[0;32mI (1550320) EE4266_NODE: CON seq=182 | mid=63204 | t_gen=1798199985356 | t_start=1798199996157 | t_done=1798199996167 (2.04) | ack_only=0 | ok=182 fail=0[0m
+
+[0;32mI (1553050) EE4266_NODE: CON seq=183 | mid=63206 | t_gen=1798199986356 | t_start=1798199996227 | t_done=1798199998905 (2.04) | ack_only=0 | ok=183 fail=0[0m
+
+[0;32mI (1557500) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=run boot=30883 generated=199 enqueued=199 dropped_src=0 send_ok=183 send_fail=0 max_q_len=30 q_len=15 sntp_sync_count=8 t_ms=1798200003349[0m
+
+[0;32mI (1557510) EE4266_NODE: GEN_DONE run=E2-L10-A-CON-r1-20261225_185626 generated=200 enqueued=200 dropped_src=0 t_ms=1798200003356[0m
+
+[0;32mI (1559540) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=183 send_fail=0 max_q_len=30 q_len=16 sntp_sync_count=8 t_ms=1798200005394[0m
+
+[0;32mI (1561590) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=183 send_fail=0 max_q_len=30 q_len=16 sntp_sync_count=8 t_ms=1798200007440[0m
+
+[0;32mI (1561680) EE4266_NODE: CON seq=184 | mid=63208 | t_gen=1798199987356 | t_start=1798199998967 | t_done=1798200007535 (2.04) | ack_only=0 | ok=184 fail=0[0m
+
+[0;32mI (1561760) EE4266_NODE: CON seq=185 | mid=63210 | t_gen=1798199988356 | t_start=1798200007598 | t_done=1798200007607 (2.04) | ack_only=0 | ok=185 fail=0[0m
+
+[0;32mI (1561820) EE4266_NODE: CON seq=186 | mid=63212 | t_gen=1798199989356 | t_start=1798200007667 | t_done=1798200007676 (2.04) | ack_only=0 | ok=186 fail=0[0m
+
+[0;32mI (1561890) EE4266_NODE: CON seq=187 | mid=63214 | t_gen=1798199990356 | t_start=1798200007737 | t_done=1798200007745 (2.04) | ack_only=0 | ok=187 fail=0[0m
+
+[0;32mI (1561960) EE4266_NODE: CON seq=188 | mid=63216 | t_gen=1798199991356 | t_start=1798200007807 | t_done=1798200007816 (2.04) | ack_only=0 | ok=188 fail=0[0m
+
+[0;32mI (1562030) EE4266_NODE: CON seq=189 | mid=63218 | t_gen=1798199992356 | t_start=1798200007877 | t_done=1798200007885 (2.04) | ack_only=0 | ok=189 fail=0[0m
+
+[0;32mI (1562110) EE4266_NODE: CON seq=190 | mid=63220 | t_gen=1798199993356 | t_start=1798200007947 | t_done=1798200007957 (2.04) | ack_only=0 | ok=190 fail=0[0m
+
+[0;32mI (1562170) EE4266_NODE: CON seq=191 | mid=63222 | t_gen=1798199994356 | t_start=1798200008017 | t_done=1798200008025 (2.04) | ack_only=0 | ok=191 fail=0[0m
+
+[0;32mI (1562250) EE4266_NODE: CON seq=192 | mid=63224 | t_gen=1798199995356 | t_start=1798200008087 | t_done=1798200008097 (2.04) | ack_only=0 | ok=192 fail=0[0m
+
+[0;32mI (1562320) EE4266_NODE: CON seq=193 | mid=63226 | t_gen=1798199996356 | t_start=1798200008157 | t_done=1798200008167 (2.04) | ack_only=0 | ok=193 fail=0[0m
+
+[0;32mI (1563630) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=193 send_fail=0 max_q_len=30 q_len=6 sntp_sync_count=8 t_ms=1798200009484[0m
+
+[0;32mI (1564770) EE4266_NODE: CON seq=194 | mid=63228 | t_gen=1798199997356 | t_start=1798200008227 | t_done=1798200010625 (2.04) | ack_only=0 | ok=194 fail=0[0m
+
+[0;32mI (1564850) EE4266_NODE: CON seq=195 | mid=63230 | t_gen=1798199998356 | t_start=1798200010687 | t_done=1798200010696 (2.04) | ack_only=0 | ok=195 fail=0[0m
+
+[0;32mI (1564920) EE4266_NODE: CON seq=196 | mid=63232 | t_gen=1798199999356 | t_start=1798200010757 | t_done=1798200010767 (2.04) | ack_only=0 | ok=196 fail=0[0m
+
+[0;32mI (1564980) EE4266_NODE: CON seq=197 | mid=63234 | t_gen=1798200000356 | t_start=1798200010827 | t_done=1798200010836 (2.04) | ack_only=0 | ok=197 fail=0[0m
+
+[0;32mI (1565050) EE4266_NODE: CON seq=198 | mid=63236 | t_gen=1798200001356 | t_start=1798200010897 | t_done=1798200010905 (2.04) | ack_only=0 | ok=198 fail=0[0m
+
+[0;32mI (1565130) EE4266_NODE: CON seq=199 | mid=63238 | t_gen=1798200002356 | t_start=1798200010967 | t_done=1798200010978 (2.04) | ack_only=0 | ok=199 fail=0[0m
+
+[0;32mI (1565190) EE4266_NODE: CON seq=200 | mid=63240 | t_gen=1798200003356 | t_start=1798200011037 | t_done=1798200011045 (2.04) | ack_only=0 | ok=200 fail=0[0m
+
+[0;32mI (1565200) EE4266_NODE: RUN_SEND_QUEUE_EMPTY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200011049[0m
+
+[0;32mI (1565680) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200011527[0m
+
+[0;32mI (1567970) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200013820[0m
+
+[0;32mI (1599650) EE4266_NODE: CTRL_SNTP_SYNC restarted=1 count_before=8 t_ms=1798200045496[0m
+
+[0;32mI (1599920) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200045774[0m
+
+[0;32mI (1600200) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200046050[0m
+
+[0;32mI (1600470) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200046322[0m
+
+[0;32mI (1600740) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200046594[0m
+
+[0;32mI (1601020) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200046867[0m
+
+[0;32mI (1601290) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200047139[0m
+
+[0;32mI (1601570) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=8 t_ms=1798200047424[0m
+
+[0;32mI (1601770) EE4266_NODE: SNTP_SYNC count=9 t_now=1798200047617 ms[0m
+
+[0;32mI (1601850) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=9 t_ms=1798200047700[0m
+
+[0;32mI (1601910) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=9 t_ms=1798200047753[0m
+
+[0;32mI (1603040) EE4266_NODE: MQTT_STARTED client_id=g03-esp32-1 keep_alive=30 rto_ms=10000 outbox_expiry_ms=360000[0m
+
+[0;32mI (1603060) EE4266_NODE: MQTT_CONNECTED t_ms=1798200048903 session_present=1[0m
+
+[0;32mI (1603070) EE4266_NODE: MQTT_PUBLISHED msg_id=22431 t_done=1798200048918[0m
+
+[0;32mI (1603300) EE4266_NODE: STATS_QUERY run=E2-L10-A-CON-r1-20261225_185626 mode=A-CON phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 max_q_len=30 q_len=0 sntp_sync_count=9 t_ms=1798200049146[0m
+

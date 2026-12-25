@@ -23,4 +23,10 @@ DeBai_DuAn_EE4266 (1).pdf
 Thumbs.db
 .DS_Store
 
+# Live capture logs tren server (ban chinh thuc da luu trong experiments/)
+server/m3_*
+server/mosquitto.log
+server/e6_*
+server/e1_*
+
 # Do NOT ignore experiments/, docs/, *.pcap, *.csv, *.log, *.json

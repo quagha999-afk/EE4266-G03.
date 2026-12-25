@@ -1,0 +1,9 @@
+none (baseline)
+# CLEANUP
+$ sudo tc qdisc del dev wlan0 root || true  # rc=0 stderr=Error: Cannot delete qdisc with handle of zero.
+$ sudo tc qdisc del dev wlan0 ingress || true  # rc=0 stderr=Error: Cannot find specified qdisc on specified device.
+$ sudo tc qdisc del dev ifb0 root || true  # rc=0 stderr=Error: Cannot delete qdisc with handle of zero.
+$ sudo tc qdisc del dev eth0 root || true  # rc=0 stderr=Error: Cannot delete qdisc with handle of zero.
+$ sudo tc qdisc del dev eth0 ingress || true  # rc=0 stderr=Error: Cannot find specified qdisc on specified device.
+$ sudo tc qdisc del dev ifb1 root || true  # rc=0 stderr=Error: Cannot delete qdisc with handle of zero.
+$ sudo ip link set dev eth0 up || true  # rc=0

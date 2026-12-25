@@ -1,0 +1,61 @@
+=== BEFORE ===
+{
+  "samples": 10,
+  "rtt_min_ms": 8.326,
+  "offset_ms": -0.759,
+  "conservative_err_ms": 4.922,
+  "valid": true
+}
+
+=== chronyc tracking (rc=0) ===
+Reference ID    : 7F7F0101 ()
+Stratum         : 10
+Ref time (UTC)  : Fri Dec 25 13:26:16 2026
+System time     : 0.000000000 seconds fast of NTP time
+Last offset     : +0.000000000 seconds
+RMS offset      : 0.000000000 seconds
+Frequency       : 0.000 ppm slow
+Residual freq   : +0.000 ppm
+Skew            : 0.000 ppm
+Root delay      : 0.000000000 seconds
+Root dispersion : 0.000000000 seconds
+Update interval : 0.0 seconds
+Leap status     : Normal
+
+=== chronyc clients (rc=0) ===
+Hostname                      NTP   Drop Int IntL Last     Cmd   Drop Int  Last
+===============================================================================
+localhost                       0      0   -   -     -     149      0   7   44m
+192.168.100.2                 400      0   6   -    19       0      0   -     -
+10.42.0.99                     63      0   8   -     1       0      0   -     -
+
+=== AFTER ===
+{
+  "samples": 10,
+  "rtt_min_ms": 7.787,
+  "offset_ms": 3.761,
+  "conservative_err_ms": 7.655,
+  "valid": true
+}
+
+=== chronyc tracking (rc=0) ===
+Reference ID    : 7F7F0101 ()
+Stratum         : 10
+Ref time (UTC)  : Fri Dec 25 13:29:28 2026
+System time     : 0.000000000 seconds fast of NTP time
+Last offset     : +0.000000000 seconds
+RMS offset      : 0.000000000 seconds
+Frequency       : 0.000 ppm slow
+Residual freq   : +0.000 ppm
+Skew            : 0.000 ppm
+Root delay      : 0.000000000 seconds
+Root dispersion : 0.000000000 seconds
+Update interval : 0.0 seconds
+Leap status     : Normal
+
+=== chronyc clients (rc=0) ===
+Hostname                      NTP   Drop Int IntL Last     Cmd   Drop Int  Last
+===============================================================================
+localhost                       0      0   -   -     -     149      0   7   48m
+192.168.100.2                 403      0   6   -    44       0      0   -     -
+10.42.0.99                     63      0   8   -   218       0      0   -     -

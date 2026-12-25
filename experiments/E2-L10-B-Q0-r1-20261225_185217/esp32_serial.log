@@ -1,0 +1,490 @@
+[0;32mI (1094690) EE4266_NODE: CTRL_START run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=warmup count=200 interval_ms=1000 warmup_n=10[0m
+
+[0;32mI (1095720) EE4266_NODE: MQTT_WARMUP_DONE seq=1 qos=0[0m
+
+[0;32mI (1096740) EE4266_NODE: MQTT_WARMUP_DONE seq=2 qos=0[0m
+
+[0;32mI (1097700) EE4266_NODE: MQTT_WARMUP_DONE seq=3 qos=0[0m
+
+[0;32mI (1098720) EE4266_NODE: MQTT_WARMUP_DONE seq=4 qos=0[0m
+
+[0;32mI (1099740) EE4266_NODE: MQTT_WARMUP_DONE seq=5 qos=0[0m
+
+[0;32mI (1100700) EE4266_NODE: MQTT_WARMUP_DONE seq=6 qos=0[0m
+
+[0;32mI (1101720) EE4266_NODE: MQTT_WARMUP_DONE seq=7 qos=0[0m
+
+[0;32mI (1102740) EE4266_NODE: MQTT_WARMUP_DONE seq=8 qos=0[0m
+
+[0;32mI (1103700) EE4266_NODE: MQTT_WARMUP_DONE seq=9 qos=0[0m
+
+[0;32mI (1104700) EE4266_NODE: PHASE_RUN_START run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 t_ms=1798199550550[0m
+
+[0;32mI (1104720) EE4266_NODE: MQTT_WARMUP_DONE seq=10 qos=0[0m
+
+[0;32mI (1105740) EE4266_NODE: MQTT_DONE seq=1 qos=0 | t_gen=1798199551550 | t_start=1798199551591 | t_done=1798199551592 | ok=1 fail=0[0m
+
+[0;32mI (1106700) EE4266_NODE: MQTT_DONE seq=2 qos=0 | t_gen=1798199552550 | t_start=1798199552551 | t_done=1798199552552 | ok=2 fail=0[0m
+
+[0;32mI (1107720) EE4266_NODE: MQTT_DONE seq=3 qos=0 | t_gen=1798199553550 | t_start=1798199553571 | t_done=1798199553573 | ok=3 fail=0[0m
+
+[0;32mI (1108700) EE4266_NODE: MQTT_DONE seq=4 qos=0 | t_gen=1798199554550 | t_start=1798199554551 | t_done=1798199554552 | ok=4 fail=0[0m
+
+[0;32mI (1109740) EE4266_NODE: MQTT_DONE seq=5 qos=0 | t_gen=1798199555550 | t_start=1798199555591 | t_done=1798199555593 | ok=5 fail=0[0m
+
+[0;32mI (1110700) EE4266_NODE: MQTT_DONE seq=6 qos=0 | t_gen=1798199556550 | t_start=1798199556551 | t_done=1798199556553 | ok=6 fail=0[0m
+
+[0;32mI (1111720) EE4266_NODE: MQTT_DONE seq=7 qos=0 | t_gen=1798199557550 | t_start=1798199557571 | t_done=1798199557572 | ok=7 fail=0[0m
+
+[0;32mI (1112740) EE4266_NODE: MQTT_DONE seq=8 qos=0 | t_gen=1798199558550 | t_start=1798199558591 | t_done=1798199558593 | ok=8 fail=0[0m
+
+[0;32mI (1113700) EE4266_NODE: MQTT_DONE seq=9 qos=0 | t_gen=1798199559550 | t_start=1798199559551 | t_done=1798199559553 | ok=9 fail=0[0m
+
+[0;32mI (1114720) EE4266_NODE: MQTT_DONE seq=10 qos=0 | t_gen=1798199560550 | t_start=1798199560571 | t_done=1798199560573 | ok=10 fail=0[0m
+
+[0;32mI (1115740) EE4266_NODE: MQTT_DONE seq=11 qos=0 | t_gen=1798199561550 | t_start=1798199561591 | t_done=1798199561593 | ok=11 fail=0[0m
+
+[0;32mI (1116700) EE4266_NODE: MQTT_DONE seq=12 qos=0 | t_gen=1798199562550 | t_start=1798199562551 | t_done=1798199562553 | ok=12 fail=0[0m
+
+[0;32mI (1117720) EE4266_NODE: MQTT_DONE seq=13 qos=0 | t_gen=1798199563550 | t_start=1798199563571 | t_done=1798199563573 | ok=13 fail=0[0m
+
+[0;32mI (1118740) EE4266_NODE: MQTT_DONE seq=14 qos=0 | t_gen=1798199564550 | t_start=1798199564591 | t_done=1798199564592 | ok=14 fail=0[0m
+
+[0;32mI (1119700) EE4266_NODE: MQTT_DONE seq=15 qos=0 | t_gen=1798199565550 | t_start=1798199565551 | t_done=1798199565553 | ok=15 fail=0[0m
+
+[0;32mI (1120720) EE4266_NODE: MQTT_DONE seq=16 qos=0 | t_gen=1798199566550 | t_start=1798199566571 | t_done=1798199566573 | ok=16 fail=0[0m
+
+[0;32mI (1121740) EE4266_NODE: MQTT_DONE seq=17 qos=0 | t_gen=1798199567550 | t_start=1798199567591 | t_done=1798199567593 | ok=17 fail=0[0m
+
+[0;32mI (1122700) EE4266_NODE: MQTT_DONE seq=18 qos=0 | t_gen=1798199568550 | t_start=1798199568551 | t_done=1798199568553 | ok=18 fail=0[0m
+
+[0;32mI (1123720) EE4266_NODE: MQTT_DONE seq=19 qos=0 | t_gen=1798199569550 | t_start=1798199569571 | t_done=1798199569572 | ok=19 fail=0[0m
+
+[0;32mI (1124740) EE4266_NODE: MQTT_DONE seq=20 qos=0 | t_gen=1798199570550 | t_start=1798199570591 | t_done=1798199570593 | ok=20 fail=0[0m
+
+[0;32mI (1125700) EE4266_NODE: MQTT_DONE seq=21 qos=0 | t_gen=1798199571550 | t_start=1798199571551 | t_done=1798199571552 | ok=21 fail=0[0m
+
+[0;32mI (1126720) EE4266_NODE: MQTT_DONE seq=22 qos=0 | t_gen=1798199572550 | t_start=1798199572571 | t_done=1798199572573 | ok=22 fail=0[0m
+
+[0;32mI (1127740) EE4266_NODE: MQTT_DONE seq=23 qos=0 | t_gen=1798199573550 | t_start=1798199573591 | t_done=1798199573592 | ok=23 fail=0[0m
+
+[0;32mI (1128700) EE4266_NODE: MQTT_DONE seq=24 qos=0 | t_gen=1798199574550 | t_start=1798199574551 | t_done=1798199574553 | ok=24 fail=0[0m
+
+[0;32mI (1129720) EE4266_NODE: MQTT_DONE seq=25 qos=0 | t_gen=1798199575550 | t_start=1798199575571 | t_done=1798199575573 | ok=25 fail=0[0m
+
+[0;32mI (1130740) EE4266_NODE: MQTT_DONE seq=26 qos=0 | t_gen=1798199576550 | t_start=1798199576591 | t_done=1798199576593 | ok=26 fail=0[0m
+
+[0;32mI (1131700) EE4266_NODE: MQTT_DONE seq=27 qos=0 | t_gen=1798199577550 | t_start=1798199577551 | t_done=1798199577553 | ok=27 fail=0[0m
+
+[0;32mI (1132720) EE4266_NODE: MQTT_DONE seq=28 qos=0 | t_gen=1798199578550 | t_start=1798199578571 | t_done=1798199578572 | ok=28 fail=0[0m
+
+[0;32mI (1133740) EE4266_NODE: MQTT_DONE seq=29 qos=0 | t_gen=1798199579550 | t_start=1798199579591 | t_done=1798199579592 | ok=29 fail=0[0m
+
+[0;32mI (1134700) EE4266_NODE: MQTT_DONE seq=30 qos=0 | t_gen=1798199580550 | t_start=1798199580551 | t_done=1798199580552 | ok=30 fail=0[0m
+
+[0;32mI (1135720) EE4266_NODE: MQTT_DONE seq=31 qos=0 | t_gen=1798199581550 | t_start=1798199581571 | t_done=1798199581573 | ok=31 fail=0[0m
+
+[0;32mI (1136740) EE4266_NODE: MQTT_DONE seq=32 qos=0 | t_gen=1798199582550 | t_start=1798199582591 | t_done=1798199582593 | ok=32 fail=0[0m
+
+[0;32mI (1137700) EE4266_NODE: MQTT_DONE seq=33 qos=0 | t_gen=1798199583550 | t_start=1798199583551 | t_done=1798199583553 | ok=33 fail=0[0m
+
+[0;32mI (1138720) EE4266_NODE: MQTT_DONE seq=34 qos=0 | t_gen=1798199584550 | t_start=1798199584571 | t_done=1798199584573 | ok=34 fail=0[0m
+
+[0;32mI (1139740) EE4266_NODE: MQTT_DONE seq=35 qos=0 | t_gen=1798199585550 | t_start=1798199585591 | t_done=1798199585593 | ok=35 fail=0[0m
+
+[0;32mI (1140710) EE4266_NODE: MQTT_DONE seq=36 qos=0 | t_gen=1798199586550 | t_start=1798199586561 | t_done=1798199586562 | ok=36 fail=0[0m
+
+[0;32mI (1141700) EE4266_NODE: MQTT_DONE seq=37 qos=0 | t_gen=1798199587550 | t_start=1798199587551 | t_done=1798199587553 | ok=37 fail=0[0m
+
+[0;32mI (1142750) EE4266_NODE: MQTT_DONE seq=38 qos=0 | t_gen=1798199588550 | t_start=1798199588601 | t_done=1798199588603 | ok=38 fail=0[0m
+
+[0;32mI (1143700) EE4266_NODE: MQTT_DONE seq=39 qos=0 | t_gen=1798199589550 | t_start=1798199589551 | t_done=1798199589553 | ok=39 fail=0[0m
+
+[0;32mI (1144720) EE4266_NODE: MQTT_DONE seq=40 qos=0 | t_gen=1798199590550 | t_start=1798199590571 | t_done=1798199590573 | ok=40 fail=0[0m
+
+[0;32mI (1145740) EE4266_NODE: MQTT_DONE seq=41 qos=0 | t_gen=1798199591550 | t_start=1798199591591 | t_done=1798199591593 | ok=41 fail=0[0m
+
+[0;32mI (1146700) EE4266_NODE: MQTT_DONE seq=42 qos=0 | t_gen=1798199592550 | t_start=1798199592551 | t_done=1798199592553 | ok=42 fail=0[0m
+
+[0;32mI (1147720) EE4266_NODE: MQTT_DONE seq=43 qos=0 | t_gen=1798199593550 | t_start=1798199593571 | t_done=1798199593573 | ok=43 fail=0[0m
+
+[0;32mI (1148740) EE4266_NODE: MQTT_DONE seq=44 qos=0 | t_gen=1798199594550 | t_start=1798199594591 | t_done=1798199594593 | ok=44 fail=0[0m
+
+[0;32mI (1149700) EE4266_NODE: MQTT_DONE seq=45 qos=0 | t_gen=1798199595550 | t_start=1798199595551 | t_done=1798199595552 | ok=45 fail=0[0m
+
+[0;32mI (1150720) EE4266_NODE: MQTT_DONE seq=46 qos=0 | t_gen=1798199596550 | t_start=1798199596571 | t_done=1798199596572 | ok=46 fail=0[0m
+
+[0;32mI (1151740) EE4266_NODE: MQTT_DONE seq=47 qos=0 | t_gen=1798199597550 | t_start=1798199597591 | t_done=1798199597592 | ok=47 fail=0[0m
+
+[0;32mI (1152700) EE4266_NODE: MQTT_DONE seq=48 qos=0 | t_gen=1798199598550 | t_start=1798199598551 | t_done=1798199598552 | ok=48 fail=0[0m
+
+[0;32mI (1153720) EE4266_NODE: MQTT_DONE seq=49 qos=0 | t_gen=1798199599550 | t_start=1798199599571 | t_done=1798199599573 | ok=49 fail=0[0m
+
+[0;32mI (1154740) EE4266_NODE: MQTT_DONE seq=50 qos=0 | t_gen=1798199600550 | t_start=1798199600591 | t_done=1798199600593 | ok=50 fail=0[0m
+
+[0;32mI (1155700) EE4266_NODE: MQTT_DONE seq=51 qos=0 | t_gen=1798199601550 | t_start=1798199601551 | t_done=1798199601553 | ok=51 fail=0[0m
+
+[0;32mI (1156720) EE4266_NODE: MQTT_DONE seq=52 qos=0 | t_gen=1798199602550 | t_start=1798199602571 | t_done=1798199602573 | ok=52 fail=0[0m
+
+[0;32mI (1157740) EE4266_NODE: MQTT_DONE seq=53 qos=0 | t_gen=1798199603551 | t_start=1798199603591 | t_done=1798199603592 | ok=53 fail=0[0m
+
+[0;32mI (1158700) EE4266_NODE: MQTT_DONE seq=54 qos=0 | t_gen=1798199604550 | t_start=1798199604551 | t_done=1798199604553 | ok=54 fail=0[0m
+
+[0;32mI (1159720) EE4266_NODE: MQTT_DONE seq=55 qos=0 | t_gen=1798199605550 | t_start=1798199605572 | t_done=1798199605574 | ok=55 fail=0[0m
+
+[0;32mI (1160740) EE4266_NODE: MQTT_DONE seq=56 qos=0 | t_gen=1798199606550 | t_start=1798199606591 | t_done=1798199606593 | ok=56 fail=0[0m
+
+[0;32mI (1161700) EE4266_NODE: MQTT_DONE seq=57 qos=0 | t_gen=1798199607550 | t_start=1798199607551 | t_done=1798199607553 | ok=57 fail=0[0m
+
+[0;32mI (1162720) EE4266_NODE: MQTT_DONE seq=58 qos=0 | t_gen=1798199608550 | t_start=1798199608571 | t_done=1798199608572 | ok=58 fail=0[0m
+
+[0;32mI (1163740) EE4266_NODE: MQTT_DONE seq=59 qos=0 | t_gen=1798199609550 | t_start=1798199609591 | t_done=1798199609592 | ok=59 fail=0[0m
+
+[0;32mI (1164700) EE4266_NODE: MQTT_DONE seq=60 qos=0 | t_gen=1798199610550 | t_start=1798199610551 | t_done=1798199610552 | ok=60 fail=0[0m
+
+[0;32mI (1165720) EE4266_NODE: MQTT_DONE seq=61 qos=0 | t_gen=1798199611550 | t_start=1798199611571 | t_done=1798199611573 | ok=61 fail=0[0m
+
+[0;32mI (1166740) EE4266_NODE: MQTT_DONE seq=62 qos=0 | t_gen=1798199612550 | t_start=1798199612591 | t_done=1798199612592 | ok=62 fail=0[0m
+
+[0;32mI (1167700) EE4266_NODE: MQTT_DONE seq=63 qos=0 | t_gen=1798199613550 | t_start=1798199613551 | t_done=1798199613552 | ok=63 fail=0[0m
+
+[0;32mI (1168720) EE4266_NODE: MQTT_DONE seq=64 qos=0 | t_gen=1798199614550 | t_start=1798199614571 | t_done=1798199614572 | ok=64 fail=0[0m
+
+[0;32mI (1169740) EE4266_NODE: MQTT_DONE seq=65 qos=0 | t_gen=1798199615550 | t_start=1798199615591 | t_done=1798199615592 | ok=65 fail=0[0m
+
+[0;32mI (1170700) EE4266_NODE: MQTT_DONE seq=66 qos=0 | t_gen=1798199616550 | t_start=1798199616551 | t_done=1798199616552 | ok=66 fail=0[0m
+
+[0;32mI (1171720) EE4266_NODE: MQTT_DONE seq=67 qos=0 | t_gen=1798199617550 | t_start=1798199617571 | t_done=1798199617572 | ok=67 fail=0[0m
+
+[0;32mI (1172740) EE4266_NODE: MQTT_DONE seq=68 qos=0 | t_gen=1798199618550 | t_start=1798199618591 | t_done=1798199618592 | ok=68 fail=0[0m
+
+[0;32mI (1173700) EE4266_NODE: MQTT_DONE seq=69 qos=0 | t_gen=1798199619550 | t_start=1798199619551 | t_done=1798199619552 | ok=69 fail=0[0m
+
+[0;32mI (1174720) EE4266_NODE: MQTT_DONE seq=70 qos=0 | t_gen=1798199620550 | t_start=1798199620571 | t_done=1798199620572 | ok=70 fail=0[0m
+
+[0;32mI (1175740) EE4266_NODE: MQTT_DONE seq=71 qos=0 | t_gen=1798199621550 | t_start=1798199621591 | t_done=1798199621592 | ok=71 fail=0[0m
+
+[0;32mI (1176700) EE4266_NODE: MQTT_DONE seq=72 qos=0 | t_gen=1798199622550 | t_start=1798199622551 | t_done=1798199622552 | ok=72 fail=0[0m
+
+[0;32mI (1177720) EE4266_NODE: MQTT_DONE seq=73 qos=0 | t_gen=1798199623550 | t_start=1798199623571 | t_done=1798199623572 | ok=73 fail=0[0m
+
+[0;32mI (1178740) EE4266_NODE: MQTT_DONE seq=74 qos=0 | t_gen=1798199624550 | t_start=1798199624591 | t_done=1798199624592 | ok=74 fail=0[0m
+
+[0;32mI (1179700) EE4266_NODE: MQTT_DONE seq=75 qos=0 | t_gen=1798199625550 | t_start=1798199625551 | t_done=1798199625552 | ok=75 fail=0[0m
+
+[0;32mI (1180720) EE4266_NODE: MQTT_DONE seq=76 qos=0 | t_gen=1798199626550 | t_start=1798199626571 | t_done=1798199626572 | ok=76 fail=0[0m
+
+[0;32mI (1181740) EE4266_NODE: MQTT_DONE seq=77 qos=0 | t_gen=1798199627550 | t_start=1798199627591 | t_done=1798199627592 | ok=77 fail=0[0m
+
+[0;32mI (1182700) EE4266_NODE: MQTT_DONE seq=78 qos=0 | t_gen=1798199628550 | t_start=1798199628551 | t_done=1798199628552 | ok=78 fail=0[0m
+
+[0;32mI (1183720) EE4266_NODE: MQTT_DONE seq=79 qos=0 | t_gen=1798199629550 | t_start=1798199629571 | t_done=1798199629572 | ok=79 fail=0[0m
+
+[0;32mI (1184740) EE4266_NODE: MQTT_DONE seq=80 qos=0 | t_gen=1798199630550 | t_start=1798199630591 | t_done=1798199630592 | ok=80 fail=0[0m
+
+[0;31mE (1184970) mqtt_client: No PING_RESP, disconnected[0m
+
+[0;33mW (1184970) EE4266_NODE: MQTT_DISCONNECTED t_ms=1798199630822[0m
+
+[0;33mW (1185700) mqtt_client: Publish: Losing qos0 data when client not connected[0m
+
+[0;33mW (1185700) EE4266_NODE: MQTT_PUB_FAIL seq=81 qos=0 t_gen=1798199631550 t_start=1798199631551[0m
+
+[0;33mW (1186720) mqtt_client: Publish: Losing qos0 data when client not connected[0m
+
+[0;33mW (1186720) EE4266_NODE: MQTT_PUB_FAIL seq=82 qos=0 t_gen=1798199632550 t_start=1798199632571[0m
+
+[0;33mW (1187740) mqtt_client: Publish: Losing qos0 data when client not connected[0m
+
+[0;33mW (1187740) EE4266_NODE: MQTT_PUB_FAIL seq=83 qos=0 t_gen=1798199633550 t_start=1798199633591[0m
+
+[0;32mI (1187990) EE4266_NODE: MQTT_CONNECTED t_ms=1798199633846 session_present=1[0m
+
+[0;32mI (1188000) EE4266_NODE: MQTT_PUBLISHED msg_id=6223 t_done=1798199633859[0m
+
+[0;32mI (1188700) EE4266_NODE: MQTT_DONE seq=84 qos=0 | t_gen=1798199634550 | t_start=1798199634551 | t_done=1798199634553 | ok=81 fail=3[0m
+
+[0;32mI (1189720) EE4266_NODE: MQTT_DONE seq=85 qos=0 | t_gen=1798199635550 | t_start=1798199635571 | t_done=1798199635573 | ok=82 fail=3[0m
+
+[0;32mI (1190740) EE4266_NODE: MQTT_DONE seq=86 qos=0 | t_gen=1798199636550 | t_start=1798199636591 | t_done=1798199636592 | ok=83 fail=3[0m
+
+[0;32mI (1191700) EE4266_NODE: MQTT_DONE seq=87 qos=0 | t_gen=1798199637550 | t_start=1798199637551 | t_done=1798199637553 | ok=84 fail=3[0m
+
+[0;32mI (1192720) EE4266_NODE: MQTT_DONE seq=88 qos=0 | t_gen=1798199638550 | t_start=1798199638571 | t_done=1798199638573 | ok=85 fail=3[0m
+
+[0;32mI (1193740) EE4266_NODE: MQTT_DONE seq=89 qos=0 | t_gen=1798199639550 | t_start=1798199639591 | t_done=1798199639593 | ok=86 fail=3[0m
+
+[0;32mI (1194700) EE4266_NODE: MQTT_DONE seq=90 qos=0 | t_gen=1798199640550 | t_start=1798199640551 | t_done=1798199640553 | ok=87 fail=3[0m
+
+[0;32mI (1195720) EE4266_NODE: MQTT_DONE seq=91 qos=0 | t_gen=1798199641550 | t_start=1798199641571 | t_done=1798199641573 | ok=88 fail=3[0m
+
+[0;32mI (1196740) EE4266_NODE: MQTT_DONE seq=92 qos=0 | t_gen=1798199642550 | t_start=1798199642591 | t_done=1798199642593 | ok=89 fail=3[0m
+
+[0;32mI (1197700) EE4266_NODE: MQTT_DONE seq=93 qos=0 | t_gen=1798199643550 | t_start=1798199643551 | t_done=1798199643553 | ok=90 fail=3[0m
+
+[0;32mI (1198720) EE4266_NODE: MQTT_DONE seq=94 qos=0 | t_gen=1798199644550 | t_start=1798199644571 | t_done=1798199644572 | ok=91 fail=3[0m
+
+[0;32mI (1199740) EE4266_NODE: MQTT_DONE seq=95 qos=0 | t_gen=1798199645550 | t_start=1798199645591 | t_done=1798199645593 | ok=92 fail=3[0m
+
+[0;32mI (1200700) EE4266_NODE: MQTT_DONE seq=96 qos=0 | t_gen=1798199646550 | t_start=1798199646551 | t_done=1798199646553 | ok=93 fail=3[0m
+
+[0;32mI (1201720) EE4266_NODE: MQTT_DONE seq=97 qos=0 | t_gen=1798199647550 | t_start=1798199647571 | t_done=1798199647572 | ok=94 fail=3[0m
+
+[0;32mI (1202740) EE4266_NODE: MQTT_DONE seq=98 qos=0 | t_gen=1798199648550 | t_start=1798199648591 | t_done=1798199648593 | ok=95 fail=3[0m
+
+[0;32mI (1203700) EE4266_NODE: MQTT_DONE seq=99 qos=0 | t_gen=1798199649550 | t_start=1798199649551 | t_done=1798199649553 | ok=96 fail=3[0m
+
+[0;32mI (1204720) EE4266_NODE: MQTT_DONE seq=100 qos=0 | t_gen=1798199650550 | t_start=1798199650571 | t_done=1798199650573 | ok=97 fail=3[0m
+
+[0;32mI (1205740) EE4266_NODE: MQTT_DONE seq=101 qos=0 | t_gen=1798199651550 | t_start=1798199651591 | t_done=1798199651592 | ok=98 fail=3[0m
+
+[0;32mI (1206700) EE4266_NODE: MQTT_DONE seq=102 qos=0 | t_gen=1798199652550 | t_start=1798199652551 | t_done=1798199652552 | ok=99 fail=3[0m
+
+[0;32mI (1207720) EE4266_NODE: MQTT_DONE seq=103 qos=0 | t_gen=1798199653550 | t_start=1798199653571 | t_done=1798199653572 | ok=100 fail=3[0m
+
+[0;32mI (1208740) EE4266_NODE: MQTT_DONE seq=104 qos=0 | t_gen=1798199654550 | t_start=1798199654591 | t_done=1798199654592 | ok=101 fail=3[0m
+
+[0;32mI (1209700) EE4266_NODE: MQTT_DONE seq=105 qos=0 | t_gen=1798199655550 | t_start=1798199655551 | t_done=1798199655553 | ok=102 fail=3[0m
+
+[0;32mI (1210720) EE4266_NODE: MQTT_DONE seq=106 qos=0 | t_gen=1798199656550 | t_start=1798199656571 | t_done=1798199656573 | ok=103 fail=3[0m
+
+[0;32mI (1211740) EE4266_NODE: MQTT_DONE seq=107 qos=0 | t_gen=1798199657550 | t_start=1798199657591 | t_done=1798199657593 | ok=104 fail=3[0m
+
+[0;32mI (1212700) EE4266_NODE: MQTT_DONE seq=108 qos=0 | t_gen=1798199658550 | t_start=1798199658551 | t_done=1798199658553 | ok=105 fail=3[0m
+
+[0;32mI (1213720) EE4266_NODE: MQTT_DONE seq=109 qos=0 | t_gen=1798199659550 | t_start=1798199659571 | t_done=1798199659573 | ok=106 fail=3[0m
+
+[0;32mI (1214740) EE4266_NODE: MQTT_DONE seq=110 qos=0 | t_gen=1798199660550 | t_start=1798199660591 | t_done=1798199660593 | ok=107 fail=3[0m
+
+[0;32mI (1215700) EE4266_NODE: MQTT_DONE seq=111 qos=0 | t_gen=1798199661550 | t_start=1798199661551 | t_done=1798199661553 | ok=108 fail=3[0m
+
+[0;32mI (1216720) EE4266_NODE: MQTT_DONE seq=112 qos=0 | t_gen=1798199662550 | t_start=1798199662571 | t_done=1798199662573 | ok=109 fail=3[0m
+
+[0;32mI (1217740) EE4266_NODE: MQTT_DONE seq=113 qos=0 | t_gen=1798199663550 | t_start=1798199663591 | t_done=1798199663593 | ok=110 fail=3[0m
+
+[0;32mI (1218700) EE4266_NODE: MQTT_DONE seq=114 qos=0 | t_gen=1798199664550 | t_start=1798199664551 | t_done=1798199664552 | ok=111 fail=3[0m
+
+[0;32mI (1219720) EE4266_NODE: MQTT_DONE seq=115 qos=0 | t_gen=1798199665550 | t_start=1798199665571 | t_done=1798199665573 | ok=112 fail=3[0m
+
+[0;32mI (1220740) EE4266_NODE: MQTT_DONE seq=116 qos=0 | t_gen=1798199666550 | t_start=1798199666591 | t_done=1798199666593 | ok=113 fail=3[0m
+
+[0;32mI (1221700) EE4266_NODE: MQTT_DONE seq=117 qos=0 | t_gen=1798199667550 | t_start=1798199667551 | t_done=1798199667552 | ok=114 fail=3[0m
+
+[0;32mI (1222720) EE4266_NODE: MQTT_DONE seq=118 qos=0 | t_gen=1798199668550 | t_start=1798199668571 | t_done=1798199668573 | ok=115 fail=3[0m
+
+[0;32mI (1223740) EE4266_NODE: MQTT_DONE seq=119 qos=0 | t_gen=1798199669550 | t_start=1798199669591 | t_done=1798199669593 | ok=116 fail=3[0m
+
+[0;32mI (1224700) EE4266_NODE: MQTT_DONE seq=120 qos=0 | t_gen=1798199670550 | t_start=1798199670551 | t_done=1798199670553 | ok=117 fail=3[0m
+
+[0;32mI (1225720) EE4266_NODE: MQTT_DONE seq=121 qos=0 | t_gen=1798199671550 | t_start=1798199671571 | t_done=1798199671573 | ok=118 fail=3[0m
+
+[0;32mI (1226740) EE4266_NODE: MQTT_DONE seq=122 qos=0 | t_gen=1798199672550 | t_start=1798199672591 | t_done=1798199672592 | ok=119 fail=3[0m
+
+[0;32mI (1227700) EE4266_NODE: MQTT_DONE seq=123 qos=0 | t_gen=1798199673550 | t_start=1798199673551 | t_done=1798199673553 | ok=120 fail=3[0m
+
+[0;32mI (1228720) EE4266_NODE: MQTT_DONE seq=124 qos=0 | t_gen=1798199674550 | t_start=1798199674571 | t_done=1798199674573 | ok=121 fail=3[0m
+
+[0;32mI (1229740) EE4266_NODE: MQTT_DONE seq=125 qos=0 | t_gen=1798199675550 | t_start=1798199675591 | t_done=1798199675593 | ok=122 fail=3[0m
+
+[0;32mI (1230700) EE4266_NODE: MQTT_DONE seq=126 qos=0 | t_gen=1798199676550 | t_start=1798199676551 | t_done=1798199676553 | ok=123 fail=3[0m
+
+[0;32mI (1231720) EE4266_NODE: MQTT_DONE seq=127 qos=0 | t_gen=1798199677550 | t_start=1798199677571 | t_done=1798199677573 | ok=124 fail=3[0m
+
+[0;32mI (1232740) EE4266_NODE: MQTT_DONE seq=128 qos=0 | t_gen=1798199678550 | t_start=1798199678591 | t_done=1798199678593 | ok=125 fail=3[0m
+
+[0;32mI (1233700) EE4266_NODE: MQTT_DONE seq=129 qos=0 | t_gen=1798199679550 | t_start=1798199679551 | t_done=1798199679553 | ok=126 fail=3[0m
+
+[0;32mI (1234720) EE4266_NODE: MQTT_DONE seq=130 qos=0 | t_gen=1798199680550 | t_start=1798199680571 | t_done=1798199680572 | ok=127 fail=3[0m
+
+[0;32mI (1235740) EE4266_NODE: MQTT_DONE seq=131 qos=0 | t_gen=1798199681550 | t_start=1798199681591 | t_done=1798199681593 | ok=128 fail=3[0m
+
+[0;32mI (1236700) EE4266_NODE: MQTT_DONE seq=132 qos=0 | t_gen=1798199682550 | t_start=1798199682551 | t_done=1798199682553 | ok=129 fail=3[0m
+
+[0;32mI (1237720) EE4266_NODE: MQTT_DONE seq=133 qos=0 | t_gen=1798199683550 | t_start=1798199683571 | t_done=1798199683573 | ok=130 fail=3[0m
+
+[0;32mI (1238740) EE4266_NODE: MQTT_DONE seq=134 qos=0 | t_gen=1798199684550 | t_start=1798199684591 | t_done=1798199684592 | ok=131 fail=3[0m
+
+[0;32mI (1239700) EE4266_NODE: MQTT_DONE seq=135 qos=0 | t_gen=1798199685550 | t_start=1798199685551 | t_done=1798199685553 | ok=132 fail=3[0m
+
+[0;32mI (1240720) EE4266_NODE: MQTT_DONE seq=136 qos=0 | t_gen=1798199686550 | t_start=1798199686571 | t_done=1798199686573 | ok=133 fail=3[0m
+
+[0;32mI (1241740) EE4266_NODE: MQTT_DONE seq=137 qos=0 | t_gen=1798199687550 | t_start=1798199687591 | t_done=1798199687593 | ok=134 fail=3[0m
+
+[0;32mI (1242700) EE4266_NODE: MQTT_DONE seq=138 qos=0 | t_gen=1798199688550 | t_start=1798199688551 | t_done=1798199688552 | ok=135 fail=3[0m
+
+[0;32mI (1243720) EE4266_NODE: MQTT_DONE seq=139 qos=0 | t_gen=1798199689550 | t_start=1798199689571 | t_done=1798199689573 | ok=136 fail=3[0m
+
+[0;32mI (1244740) EE4266_NODE: MQTT_DONE seq=140 qos=0 | t_gen=1798199690550 | t_start=1798199690591 | t_done=1798199690592 | ok=137 fail=3[0m
+
+[0;32mI (1245700) EE4266_NODE: MQTT_DONE seq=141 qos=0 | t_gen=1798199691550 | t_start=1798199691551 | t_done=1798199691553 | ok=138 fail=3[0m
+
+[0;32mI (1246720) EE4266_NODE: MQTT_DONE seq=142 qos=0 | t_gen=1798199692550 | t_start=1798199692571 | t_done=1798199692573 | ok=139 fail=3[0m
+
+[0;32mI (1247740) EE4266_NODE: MQTT_DONE seq=143 qos=0 | t_gen=1798199693550 | t_start=1798199693591 | t_done=1798199693592 | ok=140 fail=3[0m
+
+[0;32mI (1248700) EE4266_NODE: MQTT_DONE seq=144 qos=0 | t_gen=1798199694550 | t_start=1798199694551 | t_done=1798199694553 | ok=141 fail=3[0m
+
+[0;32mI (1249720) EE4266_NODE: MQTT_DONE seq=145 qos=0 | t_gen=1798199695550 | t_start=1798199695571 | t_done=1798199695573 | ok=142 fail=3[0m
+
+[0;32mI (1250740) EE4266_NODE: MQTT_DONE seq=146 qos=0 | t_gen=1798199696550 | t_start=1798199696591 | t_done=1798199696592 | ok=143 fail=3[0m
+
+[0;32mI (1251700) EE4266_NODE: MQTT_DONE seq=147 qos=0 | t_gen=1798199697550 | t_start=1798199697551 | t_done=1798199697553 | ok=144 fail=3[0m
+
+[0;32mI (1252720) EE4266_NODE: MQTT_DONE seq=148 qos=0 | t_gen=1798199698550 | t_start=1798199698571 | t_done=1798199698573 | ok=145 fail=3[0m
+
+[0;32mI (1253740) EE4266_NODE: MQTT_DONE seq=149 qos=0 | t_gen=1798199699550 | t_start=1798199699591 | t_done=1798199699592 | ok=146 fail=3[0m
+
+[0;32mI (1254700) EE4266_NODE: MQTT_DONE seq=150 qos=0 | t_gen=1798199700550 | t_start=1798199700551 | t_done=1798199700553 | ok=147 fail=3[0m
+
+[0;32mI (1255720) EE4266_NODE: MQTT_DONE seq=151 qos=0 | t_gen=1798199701550 | t_start=1798199701571 | t_done=1798199701573 | ok=148 fail=3[0m
+
+[0;32mI (1256740) EE4266_NODE: MQTT_DONE seq=152 qos=0 | t_gen=1798199702550 | t_start=1798199702591 | t_done=1798199702593 | ok=149 fail=3[0m
+
+[0;32mI (1257700) EE4266_NODE: MQTT_DONE seq=153 qos=0 | t_gen=1798199703550 | t_start=1798199703551 | t_done=1798199703553 | ok=150 fail=3[0m
+
+[0;32mI (1258720) EE4266_NODE: MQTT_DONE seq=154 qos=0 | t_gen=1798199704550 | t_start=1798199704571 | t_done=1798199704573 | ok=151 fail=3[0m
+
+[0;32mI (1259740) EE4266_NODE: MQTT_DONE seq=155 qos=0 | t_gen=1798199705550 | t_start=1798199705591 | t_done=1798199705593 | ok=152 fail=3[0m
+
+[0;32mI (1260700) EE4266_NODE: MQTT_DONE seq=156 qos=0 | t_gen=1798199706550 | t_start=1798199706551 | t_done=1798199706553 | ok=153 fail=3[0m
+
+[0;32mI (1261720) EE4266_NODE: MQTT_DONE seq=157 qos=0 | t_gen=1798199707550 | t_start=1798199707571 | t_done=1798199707572 | ok=154 fail=3[0m
+
+[0;32mI (1262740) EE4266_NODE: MQTT_DONE seq=158 qos=0 | t_gen=1798199708550 | t_start=1798199708591 | t_done=1798199708593 | ok=155 fail=3[0m
+
+[0;32mI (1263700) EE4266_NODE: MQTT_DONE seq=159 qos=0 | t_gen=1798199709550 | t_start=1798199709551 | t_done=1798199709553 | ok=156 fail=3[0m
+
+[0;32mI (1264720) EE4266_NODE: MQTT_DONE seq=160 qos=0 | t_gen=1798199710550 | t_start=1798199710571 | t_done=1798199710573 | ok=157 fail=3[0m
+
+[0;32mI (1265740) EE4266_NODE: MQTT_DONE seq=161 qos=0 | t_gen=1798199711550 | t_start=1798199711591 | t_done=1798199711593 | ok=158 fail=3[0m
+
+[0;32mI (1266700) EE4266_NODE: MQTT_DONE seq=162 qos=0 | t_gen=1798199712550 | t_start=1798199712551 | t_done=1798199712552 | ok=159 fail=3[0m
+
+[0;32mI (1267720) EE4266_NODE: MQTT_DONE seq=163 qos=0 | t_gen=1798199713550 | t_start=1798199713571 | t_done=1798199713573 | ok=160 fail=3[0m
+
+[0;32mI (1268740) EE4266_NODE: MQTT_DONE seq=164 qos=0 | t_gen=1798199714550 | t_start=1798199714591 | t_done=1798199714593 | ok=161 fail=3[0m
+
+[0;32mI (1269700) EE4266_NODE: MQTT_DONE seq=165 qos=0 | t_gen=1798199715550 | t_start=1798199715551 | t_done=1798199715553 | ok=162 fail=3[0m
+
+[0;32mI (1270720) EE4266_NODE: MQTT_DONE seq=166 qos=0 | t_gen=1798199716550 | t_start=1798199716571 | t_done=1798199716573 | ok=163 fail=3[0m
+
+[0;32mI (1271740) EE4266_NODE: MQTT_DONE seq=167 qos=0 | t_gen=1798199717550 | t_start=1798199717591 | t_done=1798199717593 | ok=164 fail=3[0m
+
+[0;32mI (1272700) EE4266_NODE: MQTT_DONE seq=168 qos=0 | t_gen=1798199718550 | t_start=1798199718551 | t_done=1798199718553 | ok=165 fail=3[0m
+
+[0;32mI (1273720) EE4266_NODE: MQTT_DONE seq=169 qos=0 | t_gen=1798199719550 | t_start=1798199719571 | t_done=1798199719573 | ok=166 fail=3[0m
+
+[0;32mI (1274740) EE4266_NODE: MQTT_DONE seq=170 qos=0 | t_gen=1798199720550 | t_start=1798199720591 | t_done=1798199720593 | ok=167 fail=3[0m
+
+[0;32mI (1275700) EE4266_NODE: MQTT_DONE seq=171 qos=0 | t_gen=1798199721550 | t_start=1798199721551 | t_done=1798199721553 | ok=168 fail=3[0m
+
+[0;32mI (1276720) EE4266_NODE: MQTT_DONE seq=172 qos=0 | t_gen=1798199722550 | t_start=1798199722571 | t_done=1798199722573 | ok=169 fail=3[0m
+
+[0;32mI (1277740) EE4266_NODE: MQTT_DONE seq=173 qos=0 | t_gen=1798199723550 | t_start=1798199723591 | t_done=1798199723593 | ok=170 fail=3[0m
+
+[0;32mI (1278700) EE4266_NODE: MQTT_DONE seq=174 qos=0 | t_gen=1798199724550 | t_start=1798199724551 | t_done=1798199724553 | ok=171 fail=3[0m
+
+[0;32mI (1279720) EE4266_NODE: MQTT_DONE seq=175 qos=0 | t_gen=1798199725550 | t_start=1798199725571 | t_done=1798199725573 | ok=172 fail=3[0m
+
+[0;32mI (1280740) EE4266_NODE: MQTT_DONE seq=176 qos=0 | t_gen=1798199726550 | t_start=1798199726591 | t_done=1798199726593 | ok=173 fail=3[0m
+
+[0;32mI (1281700) EE4266_NODE: MQTT_DONE seq=177 qos=0 | t_gen=1798199727550 | t_start=1798199727551 | t_done=1798199727553 | ok=174 fail=3[0m
+
+[0;32mI (1282720) EE4266_NODE: MQTT_DONE seq=178 qos=0 | t_gen=1798199728550 | t_start=1798199728571 | t_done=1798199728573 | ok=175 fail=3[0m
+
+[0;32mI (1283740) EE4266_NODE: MQTT_DONE seq=179 qos=0 | t_gen=1798199729550 | t_start=1798199729591 | t_done=1798199729593 | ok=176 fail=3[0m
+
+[0;32mI (1284700) EE4266_NODE: MQTT_DONE seq=180 qos=0 | t_gen=1798199730550 | t_start=1798199730551 | t_done=1798199730553 | ok=177 fail=3[0m
+
+[0;32mI (1285720) EE4266_NODE: MQTT_DONE seq=181 qos=0 | t_gen=1798199731550 | t_start=1798199731571 | t_done=1798199731573 | ok=178 fail=3[0m
+
+[0;32mI (1286740) EE4266_NODE: MQTT_DONE seq=182 qos=0 | t_gen=1798199732550 | t_start=1798199732591 | t_done=1798199732592 | ok=179 fail=3[0m
+
+[0;32mI (1287700) EE4266_NODE: MQTT_DONE seq=183 qos=0 | t_gen=1798199733550 | t_start=1798199733551 | t_done=1798199733553 | ok=180 fail=3[0m
+
+[0;32mI (1288720) EE4266_NODE: MQTT_DONE seq=184 qos=0 | t_gen=1798199734550 | t_start=1798199734571 | t_done=1798199734573 | ok=181 fail=3[0m
+
+[0;32mI (1289740) EE4266_NODE: MQTT_DONE seq=185 qos=0 | t_gen=1798199735550 | t_start=1798199735591 | t_done=1798199735593 | ok=182 fail=3[0m
+
+[0;32mI (1290700) EE4266_NODE: MQTT_DONE seq=186 qos=0 | t_gen=1798199736550 | t_start=1798199736551 | t_done=1798199736553 | ok=183 fail=3[0m
+
+[0;32mI (1291720) EE4266_NODE: MQTT_DONE seq=187 qos=0 | t_gen=1798199737550 | t_start=1798199737571 | t_done=1798199737572 | ok=184 fail=3[0m
+
+[0;32mI (1292740) EE4266_NODE: MQTT_DONE seq=188 qos=0 | t_gen=1798199738550 | t_start=1798199738591 | t_done=1798199738593 | ok=185 fail=3[0m
+
+[0;32mI (1293700) EE4266_NODE: MQTT_DONE seq=189 qos=0 | t_gen=1798199739550 | t_start=1798199739551 | t_done=1798199739553 | ok=186 fail=3[0m
+
+[0;32mI (1294720) EE4266_NODE: MQTT_DONE seq=190 qos=0 | t_gen=1798199740550 | t_start=1798199740571 | t_done=1798199740573 | ok=187 fail=3[0m
+
+[0;32mI (1295740) EE4266_NODE: MQTT_DONE seq=191 qos=0 | t_gen=1798199741550 | t_start=1798199741591 | t_done=1798199741593 | ok=188 fail=3[0m
+
+[0;32mI (1296700) EE4266_NODE: MQTT_DONE seq=192 qos=0 | t_gen=1798199742550 | t_start=1798199742551 | t_done=1798199742552 | ok=189 fail=3[0m
+
+[0;32mI (1297720) EE4266_NODE: MQTT_DONE seq=193 qos=0 | t_gen=1798199743550 | t_start=1798199743571 | t_done=1798199743573 | ok=190 fail=3[0m
+
+[0;32mI (1298740) EE4266_NODE: MQTT_DONE seq=194 qos=0 | t_gen=1798199744550 | t_start=1798199744591 | t_done=1798199744593 | ok=191 fail=3[0m
+
+[0;32mI (1299700) EE4266_NODE: MQTT_DONE seq=195 qos=0 | t_gen=1798199745550 | t_start=1798199745551 | t_done=1798199745552 | ok=192 fail=3[0m
+
+[0;32mI (1300720) EE4266_NODE: MQTT_DONE seq=196 qos=0 | t_gen=1798199746550 | t_start=1798199746571 | t_done=1798199746573 | ok=193 fail=3[0m
+
+[0;32mI (1301740) EE4266_NODE: MQTT_DONE seq=197 qos=0 | t_gen=1798199747550 | t_start=1798199747591 | t_done=1798199747592 | ok=194 fail=3[0m
+
+[0;32mI (1302700) EE4266_NODE: MQTT_DONE seq=198 qos=0 | t_gen=1798199748550 | t_start=1798199748551 | t_done=1798199748552 | ok=195 fail=3[0m
+
+[0;32mI (1303720) EE4266_NODE: MQTT_DONE seq=199 qos=0 | t_gen=1798199749550 | t_start=1798199749571 | t_done=1798199749572 | ok=196 fail=3[0m
+
+[0;32mI (1304700) EE4266_NODE: GEN_DONE run=E2-L10-B-Q0-r1-20261225_185217 generated=200 enqueued=200 dropped_src=0 t_ms=1798199750550[0m
+
+[0;32mI (1304720) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=196 send_fail=3 max_q_len=1 q_len=1 sntp_sync_count=7 t_ms=1798199750570[0m
+
+[0;32mI (1304730) EE4266_NODE: MQTT_DONE seq=200 qos=0 | t_gen=1798199750550 | t_start=1798199750583 | t_done=1798199750584 | ok=197 fail=3[0m
+
+[0;32mI (1304740) EE4266_NODE: RUN_SEND_QUEUE_EMPTY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199750593[0m
+
+[0;32mI (1306750) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199752601[0m
+
+[0;32mI (1309030) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199754890[0m
+
+[0;32mI (1340260) EE4266_NODE: CTRL_SNTP_SYNC restarted=1 count_before=7 t_ms=1798199786113[0m
+
+[0;32mI (1340530) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199786380[0m
+
+[0;32mI (1340800) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199786658[0m
+
+[0;32mI (1341080) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199786936[0m
+
+[0;32mI (1341360) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199787212[0m
+
+[0;32mI (1341640) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199787490[0m
+
+[0;32mI (1341910) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199787768[0m
+
+[0;32mI (1342190) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199788046[0m
+
+[0;32mI (1342470) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199788324[0m
+
+[0;32mI (1342750) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199788604[0m
+
+[0;32mI (1343030) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199788883[0m
+
+[0;32mI (1343310) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199789160[0m
+
+[0;32mI (1343590) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199789441[0m
+
+[0;32mI (1343860) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199789719[0m
+
+[0;32mI (1344140) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199789998[0m
+
+[0;32mI (1344420) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199790278[0m
+
+[0;32mI (1344700) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199790558[0m
+
+[0;32mI (1344980) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=7 t_ms=1798199790836[0m
+
+[0;32mI (1345110) EE4266_NODE: SNTP_SYNC count=8 t_now=1798199790962 ms[0m
+
+[0;32mI (1345260) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=8 t_ms=1798199791109[0m
+
+[0;32mI (1345340) EE4266_NODE: STATS_QUERY run=E2-L10-B-Q0-r1-20261225_185217 mode=B-Q0 phase=idle boot=30883 generated=200 enqueued=200 dropped_src=0 send_ok=197 send_fail=3 max_q_len=1 q_len=0 sntp_sync_count=8 t_ms=1798199791188[0m
+
