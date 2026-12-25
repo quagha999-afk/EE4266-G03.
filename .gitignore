@@ -1,0 +1,26 @@
+# ESP-IDF build & managed components
+build/
+managed_components/
+sdkconfig.old
+dependencies.lock
+*.elf
+*.map
+*.bin
+
+# Local Wi-Fi secrets (never commit passwords)
+firmware/esp32_node/main/wifi_secrets.h
+
+# Python caches & virtualenvs
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Environment, editor & reference PDF
+.env
+.vscode/
+DeBai_DuAn_EE4266 (1).pdf
+Thumbs.db
+.DS_Store
+
+# Do NOT ignore experiments/, docs/, *.pcap, *.csv, *.log, *.json

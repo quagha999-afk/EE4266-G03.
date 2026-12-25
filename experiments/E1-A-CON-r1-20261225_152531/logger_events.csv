@@ -1,0 +1,3 @@
+t_ms,event,detail
+1798185708772,CONNECT,rc=Success session_present=True
+1798185708786,SUBACK,mid=1 granted_qos=[2] ok=True

@@ -1,0 +1,15 @@
+{
+  "client_id": "logger-g03",
+  "clean_session": 0,
+  "subscribe_topic": "ee4266/g03/#",
+  "subscribe_qos": 2,
+  "granted_qos": [
+    2
+  ],
+  "suback_ok": true,
+  "t_suback_ms": 1798184081510,
+  "connected": true,
+  "session_present": false,
+  "messages_logged": 0,
+  "output_file": "D:\\IoT_1\\EE4266-G03\\server\\m1_check_raw.csv"
+}

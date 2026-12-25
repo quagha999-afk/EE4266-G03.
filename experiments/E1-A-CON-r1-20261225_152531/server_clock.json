@@ -1,0 +1,10 @@
+{
+  "samples": 10,
+  "rtt_min_ms": 1.09,
+  "offset_ms": 5.016,
+  "conservative_err_ms": 5.561,
+  "valid": true,
+  "ntp_server": "192.168.100.1",
+  "t_check_ms": 1798186959443,
+  "w32tm_status": "Leap Indicator: 0(no warning)\nStratum: 11 (secondary reference - syncd by (S)NTP)\nPrecision: -23 (119.209ns per tick)\nRoot Delay: 0.0013471s\nRoot Dispersion: 0.0171426s\nReferenceId: 0xC0A86401 (source IP:  192.168.100.1)\nLast Successful Sync Time: 25/12/2026 15:22:38\nSource: 192.168.100.1,0x8 \nPoll Interval: 6 (64s)"
+}
