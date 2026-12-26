@@ -66,7 +66,23 @@ Hệ thống 3 tầng theo sơ đồ địa chỉ chuẩn Phụ lục A.1 (cáp 
    ```bash
    python3 gateway/bridge.py
    ```
-3. Chạy thí nghiệm từ `gateway/` *(sẽ được nâng cấp đủ 8 bước + `ifb` 2 chiều ở Bước 1c)*.
+3. Chạy thí nghiệm từ `gateway/`:
+   ```bash
+   # 1 lượt hoặc 1 lô chế độ (E1–E6, tự động 8 bước + netem 2 chiều ifb0/ifb1)
+   python3 gateway/run_exp.py --exp E1 --modes A-CON,A-NON,B-Q0,B-Q1,B-Q2 --shuffle --seed 101 --rep 1
+   # Chạy tự động qua đêm phần còn lại M3
+   sudo nohup bash gateway/run_overnight_m3.sh 10.42.0.99 > ~/ee4266/overnight.log 2>&1 &
+   ```
+
+## Phân tích & Tái lập đồ thị M3
+Chạy lại toàn bộ bảng số liệu và 6 đồ thị trực tiếp từ dữ liệu thô trong `experiments/`:
+```powershell
+python analysis\analyze.py --all experiments --out analysis\summary_table.csv
+python analysis\generate_m3_charts.py
+```
+- Báo cáo phân tích chi tiết (bảng tổng hợp + 6 câu hỏi Mục 6.9 + chọn cấu hình U1–U3): [docs/M3_phan_tich_ket_qua.md](docs/M3_phan_tich_ket_qua.md)
+- Dàn slide nháp 7 phút (10 slide): [docs/M3_slide_nhap.md](docs/M3_slide_nhap.md)
+- Bảng tổng hợp theo `(exp, mode)`: [analysis/m3_grouped_summary.csv](analysis/m3_grouped_summary.csv) | Đồ thị: `analysis/plots/fig1..fig6.png`
 
 ## Nguồn tham khảo
 - OASIS MQTT Version 3.1.1; RFC 7252 (CoAP).
