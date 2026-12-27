@@ -77,6 +77,7 @@ Hệ thống 3 tầng theo sơ đồ địa chỉ chuẩn Phụ lục A.1 (cáp 
 ## Phân tích & Tái lập đồ thị M3
 Chạy lại toàn bộ bảng số liệu và 6 đồ thị trực tiếp từ dữ liệu thô trong `experiments/`:
 ```powershell
+cd d:\IoT_1\EE4266-G03
 python analysis\analyze.py --all experiments --out analysis\summary_table.csv
 python analysis\generate_m3_charts.py
 ```
